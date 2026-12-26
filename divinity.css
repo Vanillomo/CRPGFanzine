@@ -1,0 +1,44 @@
+#dos{
+  width:100vw;height:100dvh;max-width:none;max-height:none;overflow:hidden;
+  background:url(dos-art/menu-82.png) center/cover;
+  color:#efd5a1;font:clamp(14px,1.12vw,25px) SimSun,serif
+}
+#dos::backdrop,#dos .large::backdrop{background:url(dos-art/menu-82.png) center/cover}
+#dos>header{margin:auto;width:min(96vw,146vh);height:8vh;padding:0 1%}
+#dos strong{font:bold 2.6vh SimSun;letter-spacing:.14em}
+#dos :is(header,article) button{position:static;color:inherit;border:none;border-radius:0;background:none}
+#dos>header button,#dos article footer button,#dos .large button{
+  background:url(dos-art/menu-16.png) center/100% 100% no-repeat;color:#ffe7be;padding:.5em 2em
+}
+#dos header button:hover,#dos article footer button:hover,#dos .large button:hover{background-image:url(dos-art/menu-24.png)}
+#dos article{
+  width:min(96vw,145vh);height:min(90vh,65vw);margin:auto;display:grid;
+  grid-template:7.35% minmax(0,1fr) 11% / 35% 65%;color:#382719;container-type:size;
+  background:url(dos-art/journal-284.png) center/100% 100% no-repeat,url(dos-art/journal-277.png) center/100% 100% no-repeat
+}
+#dos nav{grid-column:1/-1;gap:0;justify-content:flex-start;padding-left:3%;color:#ecd5ad}
+#dos nav button{background:url(dos-art/journal-218.png) center/100% 100% no-repeat;width:19%;height:90%;font:bold 2.55cqh SimSun;letter-spacing:.22em;padding:0}
+#dos nav button:hover{background-image:url(dos-art/journal-216.png)}
+#dos nav button[aria-pressed=true]{background-image:url(dos-art/journal-225.png)}
+#dos nav button[aria-pressed=true]:hover{background-image:url(dos-art/journal-223.png)}
+#dos aside{margin:8% 6% 5% 11%;overflow:auto;scrollbar-width:none}
+#dos aside button{display:flex;align-items:center;gap:1cqw;width:100%;height:16.5%;min-height:56px;padding:.8cqh 1cqw;text-align:left;font:bold 2.5cqh SimSun;background:url(dos-art/journal-288.png) center bottom/100% auto no-repeat}
+#dos aside button:before{content:'';width:1.3cqw;height:3cqh;background:url(dos-art/journal-40.png) center/contain no-repeat;flex:none}
+#dos aside button[aria-pressed=true]:before{background-image:url(dos-art/journal-35.png)}
+#dos aside button:hover:before{background-image:url(dos-art/journal-25.png)}
+#dos aside button[aria-pressed=true]{background:url(dos-art/journal-225.png) center/100% 96% no-repeat;color:#ffedc3}
+#dos aside img{height:76%;max-width:21%;object-fit:cover}
+#dos small{display:block;font:normal 2cqh/1.4 SimSun;margin-top:.4cqh}
+#dos .folio{display:grid;grid-template-rows:10% minmax(0,1fr) 8%;margin:3.4% 7% 2% 6%;min-height:0}
+#dos h2{font:bold 3.3cqh SimSun;text-align:center;letter-spacing:.1em;margin:auto;width:100%;padding-bottom:1.4cqh;background:url(dos-art/journal-288.png) bottom center/100% auto no-repeat}
+#dos .content{overflow:auto;scrollbar-width:none;min-height:0}
+#dos .picture{height:100%;width:100%;display:flex;align-items:center;justify-content:center;padding:1.4cqh 0;cursor:zoom-in}
+#dos .picture img{max-height:100%;max-width:100%;width:auto;object-fit:contain}
+#dos .picture img:not(:only-child){max-width:50%}
+#dos p{margin:.6em 4%;text-indent:2em;font:clamp(18px,2.45cqh,30px)/1.85 SimSun,serif}
+#dos footer{font:bold 2cqh SimSun;gap:2vw;background:url(dos-art/journal-288.png) center top/100% auto no-repeat}
+#dos .large{width:min(98vw,1500px);height:98vh;overflow:auto;background:url(dos-art/menu-82.png) center/cover}
+#dos .large div{display:flex}
+#dos .large img{width:100%;max-width:1050px;margin:auto}
+#dos .large img:not(:only-child){width:50%}
+#dos .large button{position:fixed;right:16px;top:16px;border:0}
