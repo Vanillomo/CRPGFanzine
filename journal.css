@@ -25,70 +25,105 @@
 #rt #artZoom button:hover{background-image:url(rt-art/PadLens.png)}
 #rt article{
   margin:auto;position:relative;container-type:size;
-  width:100vw;height:100dvh;
+  width:96vw;height:91dvh;margin:6vh 0 0 .4vw;
   background:url(rt-art/Pad_3776x2068.png) center/100% 100% no-repeat
 }
 #rt article:before,#rt article:after,#rt nav:before,#rt aside:before,#rt aside:after,#rt .monitor:after{
   content:'';position:absolute;pointer-events:none;background-size:100% 100%;background-repeat:no-repeat
 }
 #rt article:before{background-image:url(rt-art/PadLogoBottom.png);width:10%;height:7.4%;bottom:3%;left:45%}
-#rt article:after{background-image:url(rt-art/PadOneStamp.png);width:5.1%;height:21%;bottom:-10%;left:76%}
-#rt nav{position:absolute;inset:3.3% 10.8% auto 11.6%;height:7%;gap:0;color:#391900;touch-action:none;user-select:none}
-#rt nav button{position:relative;z-index:1;font:normal 3.96cqh RTJournal,serif;letter-spacing:.1em;width:33.333%;height:100%;padding:0}
+#rt article:after{background-image:url(rt-art/PadOneStamp.png);width:5.1%;height:18%;bottom:-7%;left:76%}
+#rt nav{position:absolute;inset:3.3% 30.3% auto 31.1%;height:7%;gap:0;color:#391900;touch-action:none;user-select:none}
+#rt nav button{position:relative;z-index:2;font:normal min(3.85cqh,2.36cqw) RTJournal,serif;letter-spacing:.045em;width:33.333%;height:100%;padding:0}
 #rt nav .lens{
-  position:absolute;left:0;width:33.333%;height:167%;pointer-events:none;
-  background:url(rt-art/PadLens.png) center/84% 100% no-repeat;
+  position:absolute;left:0;width:33.333%;height:158%;pointer-events:none;z-index:1;
+  background:url(rt-art/PadLens.png) center/107% 100% no-repeat;
   transition:transform .16s ease-out
 }
 #rt nav .lens:before{
-  content:'';position:absolute;left:19%;top:-12%;width:62%;height:45%;
+  content:'';position:absolute;left:8%;top:-18%;width:84%;height:50%;
   background:url(rt-art/PadLensAquila.png) center/contain no-repeat
 }
 #rt aside{
-  position:absolute;left:6.6%;top:14%;width:26%;height:75%;
-  background:url(rt-art/TopOverPaperScroll_M.png) top/100% 8% no-repeat,
-    url(rt-art/BottomOverPaperScroll_M.png) bottom/100% 8% no-repeat,
+  position:absolute;left:6.6%;top:14%;width:24.6%;height:75%;
+  background:url(rt-art/TopOverPaperScroll_M.png) top/100% 6% no-repeat,
+    url(rt-art/BottomOverPaperScroll_M.png) bottom/100% 6% no-repeat,
     url(rt-art/PaperScroll_M.png) center/100% 100% no-repeat;
-  color:#413f3b;padding:2.5cqh 1.25cqw;display:flex;flex-direction:column
+  color:#413f3b;padding:2.55cqh 1cqw;display:flex;flex-direction:column
 }
 #rt aside:before{background-image:url(rt-art/PadDoubleStamp.png);width:24%;height:49%;top:-12%;left:-19%}
 #rt aside:after{background-image:url(rt-art/PadSpicBottom.png);width:12%;height:13%;left:66%;bottom:-16%}
-#rt h2{font:normal 2.6cqh RTJournal,serif;text-align:center;margin:1.5cqh auto}
-#entries{flex:1;min-height:0;overflow:auto;scrollbar-width:none}
-#entries button{display:flex;width:100%;height:16.6%;align-items:center;text-align:left;gap:.75cqw;padding:1.05cqh 1.4cqw;font:normal clamp(16px,min(2.60cqh,1.54cqw),38px) RTJournal,serif;background:url(rt-art/PadEarTile.png) center bottom/90% 5% no-repeat}
-#entries img{height:74%;width:3.1cqw;object-fit:cover}
-#entries span{white-space:nowrap;line-height:1.3}
-#entries button:hover{background:url("rt-art/PadShowCompleteBack (1).png") center/100% 100% no-repeat}
-#entries button[aria-pressed=true]{background:url(rt-art/PadRodSelector.png) center/100% 100% no-repeat;color:#a3e179}
-#rt .monitor{
-  position:absolute;left:34.4%;top:13.2%;width:60.5%;height:76.8%;
-  background:url(rt-art/Monitor_M.png) center/100% 100% no-repeat;
-  padding:4cqh 2.75cqw;display:grid;grid-template-rows:11% minmax(0,1fr);color:#d8e5cf
+#rt #entries{height:100%;overflow:auto;scrollbar-width:none;color:#413f3b}
+#rt #entries h2{
+  display:flex;align-items:center;margin:0 auto;padding:0;width:94%;height:9%;color:#353430;
+  font:normal 2.85cqh RTJournal,serif;justify-content:space-between;
+  background:url(rt-art/journal/paper-title.png) center/100% 100% no-repeat
 }
-#rt .monitor:after{top:2%;right:-4.2%;height:96%;width:3.35%;background-image:url(rt-art/InventoryRightPad_ScrollBack.png)}
-#rt .monitor header{padding:0 1.5vw 0 5vw;background:url(rt-art/JournalIcon_Quest_Monitor.png) left center/auto 100% no-repeat,url(rt-art/JournalMonitor_QuestCaptionBackground.png) center/100% 100% no-repeat;font:clamp(19px,2.71cqh,36px) RTJournal,serif;color:#a2a8cc}
-#folio{font:clamp(15px,1.88cqh,26px) RTJournal,serif;white-space:nowrap;color:#81ac6f}
+#rt #entries button[data-index]{
+  width:100%;height:13.6%;padding:0 1cqw 0 4.2cqw;display:flex;justify-content:space-between;
+  align-items:center;text-align:left;font:normal clamp(15px,min(2.32cqh,1.34cqw),36px) RTJournal,serif;
+  background:url(rt-art/PadEarTile.png) bottom center/90% 4% no-repeat
+}
+#rt #entries button[data-index] img{width:2.76cqw;height:69%;object-fit:contain}
+#rt #entries button[data-index]:hover{background:url("rt-art/PadShowCompleteBack (1).png") center/100% 100% no-repeat}
+
+
+#rt .monitor{
+  position:absolute;left:34%;top:13.2%;width:60.5%;height:76.8%;
+  background:url(rt-art/Monitor_M.png) center/100% 100% no-repeat;
+  padding:4.6cqh 2.6cqw;display:grid;grid-template-rows:21% minmax(0,1fr);color:#d8e5cf
+}
+#rt .monitor:after{top:12.7%;right:-4.2%;height:80%;width:3.35%;background-image:url(rt-art/InventoryRightPad_ScrollBack.png)}
+#rt .monitor header{
+  position:relative;display:flex;align-items:center;justify-content:flex-start;gap:0;
+  padding:0 1% 0 0;background:url(rt-art/journal/status.png) 4.5% 8.5%/9% 25% no-repeat,
+    url(rt-art/journal/title-icon.png) 1% 48%/7.6% auto no-repeat,
+    url(rt-art/journal/side.png) left 48%/1% 56% no-repeat,
+    
+    url(rt-art/journal/divider.png) center bottom/100% 8% no-repeat;
+}
+#rt .caption{
+  margin-left:8.55%;width:66.1%;height:55%;display:flex;align-items:center;position:relative;
+  padding-left:1.65cqw;font:normal clamp(18px,2.62cqh,36px)/1.28 RTJournal,serif;color:#e5dce5
+}
+#rt #workType{position:absolute;left:8.4%;bottom:100%;font:normal clamp(13px,1.84cqh,26px)/1.3 RTJournal,serif;color:#d7ca98}
+#rt .caption:after{
+  content:'';position:absolute;inset:0;pointer-events:none;
+  background:url(rt-art/journal/title-band.png) 83% center/123% 149% no-repeat;
+  z-index:-1
+}
+#rt .monitor header{isolation:isolate}
+#rt .emblem{
+  flex:1;height:56%;display:flex;justify-content:center;align-items:center;
+  background:url(rt-art/journal/wing.png) center/auto 100% no-repeat,url(rt-art/journal/code.png) center/100% 100% no-repeat
+}
+#rt #folio{position:absolute;bottom:2%;right:2.4%;font:clamp(14px,1.75cqh,26px) RTJournal,serif;white-space:nowrap;color:#81ac6f}
 #display{min-height:0;overflow:auto;scrollbar-width:none}
 #rt .portrait{height:100%;width:100%;display:flex;align-items:center;justify-content:center;cursor:zoom-in;padding:1.5cqh 0 0}
 #rt .portrait img{max-height:100%;max-width:100%}
 #rt .story{
-  width:94%;margin:auto;padding:2.1cqh 0 3cqh;
-  font:clamp(17px,2.19cqh,32px)/1.48 RTJournal,serif;color:#9c9c9b
+  width:94%;margin:auto;padding:1.4cqh 0 3cqh;
+  font:clamp(17px,2.27cqh,32px)/1.5 RTJournal,serif;color:#c4c2be
 }
-#rt .story p{margin:0 0 .65em;text-indent:0}
+#rt .story p{margin:0 0 .65em;text-indent:2em}
+#rt .story p:has(>strong){text-indent:0}
 #rt .story strong{font:700 1.05em/1.55 RTJournal,serif;color:#a3e179;letter-spacing:normal}
 #rt #artZoom{width:100vw;height:100vh;background:url(rt-art/JournalBackground.png) center/cover;overflow:hidden;color:inherit}
 #rt #artZoom img{width:auto;max-width:none;margin:auto;flex:none;cursor:grab;user-select:none;touch-action:none}
 #rt #artZoom img:active{cursor:grabbing}
-#rt #artZoom .zoomControls{height:8vh;display:flex;align-items:center;justify-content:center;gap:.6vw;font:clamp(15px,1.85vh,26px) RTJournal,serif}
+#rt #artZoom .zoomControls{height:8vh;width:100%;display:flex;align-items:center;justify-content:center;gap:.6vw;font:clamp(15px,1.85vh,26px) RTJournal,serif}
 #rt #artZoom .panArea{height:92vh;display:flex;overflow:auto;overscroll-behavior:contain;scrollbar-width:none}
-#rt #artZoom .zoomControls button{position:static;color:inherit}
+#rt #artZoom .zoomControls button{
+  position:static;display:grid;place-items:center;width:5.4em;min-width:0;
+  padding:0 0 .24em .02em;font:inherit;line-height:1;letter-spacing:0;
+  text-align:center;white-space:nowrap;color:inherit;font-variant-numeric:tabular-nums
+}
 #rt #artZoom .zoomControls button:disabled{cursor:default}
 #rt #artZoom .zoomControls button:disabled:hover{background-image:url(rt-art/PadRodSelector.png)}
 #artZoom::backdrop{background:none}
 
 #rt #pageScroll{
-  position:absolute;right:-4.2%;top:2%;width:3.35%;height:96%;margin:0;
+  position:absolute;right:-4.2%;top:12.7%;width:3.35%;height:80%;margin:0;
   writing-mode:vertical-lr;appearance:none;cursor:pointer;
   background:url(rt-art/InventoryRightPad_ScrollBack.png) center/100% 100% no-repeat
 }
@@ -100,16 +135,92 @@
 #rt .monitor:after{pointer-events:none}
 #rt .monitor:has(#pageScroll:enabled):after{display:none}
 #rt #display{overscroll-behavior:contain}
-#rt aside h2{padding:1.1cqh 0;width:96%;background:url("rt-art/PadShowCompleteBack (1).png") center/100% 100% no-repeat}
-#rt #entries button{padding:1.15cqh 1.7cqw;gap:.8cqw}
-#rt #entries button:is([data-index="4"],[data-index="5"]){flex-direction:row-reverse;justify-content:space-between;padding-inline:2.4cqw 2cqw}
-#rt #entries button:is([data-index="4"],[data-index="5"]) img{height:60%;width:2.6cqw}
+
+#rt #exitJournal{
+  position:absolute;right:.35vw;top:.25vh;width:min(4.2vw,7.6vh);aspect-ratio:1;z-index:4;padding:0;
+  background:url(rt-art/journal/icon8.png) center/42% 42% no-repeat,
+    url(rt-art/journal/return.png) center/78% 78% no-repeat,
+    url(rt-art/journal/socket.png) center/100% 100% no-repeat
+}
+#rt #exitJournal:hover{background-image:url(rt-art/journal/icon8.png),url(rt-art/journal/return-hover.png),url(rt-art/journal/socket.png)}
+#rt #exitJournal:after{
+  content:'';position:absolute;top:68%;right:-3%;width:39%;height:39%;
+  background:url(rt-art/journal/vent.png) center/contain no-repeat;pointer-events:none
+}
+#rt .serviceStrip{
+  position:absolute;right:.15vw;top:50%;transform:translateY(-50%);z-index:3;
+  width:min(3.2vw,5.6vh);display:flex;flex-direction:column;align-items:center;
+  background:url(rt-art/journal/shelf.png) center/100% 100% no-repeat;
+  pointer-events:none;user-select:none;padding-block:1.65em 1.35em
+}
+#rt .serviceStrip span{
+  display:grid;place-items:center;width:76%;aspect-ratio:1;
+  background:url(rt-art/journal/slot.png) center/contain no-repeat
+}
+#rt .serviceStrip span:nth-child(3){background-image:url(rt-art/journal/slot-on.png)}
+#rt .serviceStrip img{width:66%;height:66%;object-fit:contain}
+#rt article nav:after,#rt nav:before{content:none}
+#rt nav .tabJoint{
+  position:absolute;top:-5%;width:6.8%;height:110%;pointer-events:none;
+  background:url(rt-art/journal/tab-separator.png) center/contain no-repeat
+}
+#rt nav .tabJoint:nth-of-type(1){left:-3.4%}
+#rt nav .tabJoint:nth-of-type(2){left:29.933%}
+#rt nav .tabJoint:nth-of-type(3){left:63.267%}
+#rt nav .tabJoint:nth-of-type(4){left:96.6%}
+
+#rt .monitor:before{content:'';position:absolute;top:12.7%;left:-5%;width:3.35%;height:80%;pointer-events:none;background:url(rt-art/journal/groove.png) center/100% 100% no-repeat}
+#rt aside{isolation:isolate}
+#rt aside:before{z-index:1}
+#rt #entries{overflow:visible;position:relative}
+
+
+#rt #entries button[data-index] span{white-space:normal}
+#rt #display{padding-top:1.3cqh}
+
+#rt .caption:before{
+  content:'';position:absolute;left:0;top:0;width:1.5%;height:100%;
+  background:url(rt-art/journal/side.png) center/100% 100% no-repeat;pointer-events:none
+}
+
+#rt button.jump,#rt button.jump:hover{
+  position:absolute;right:-4.2%;width:3.35%;height:5.6%;padding:0;
+  background:url(rt-art/journal/ButtonBNArrow_Normal.png) center/100% 100% no-repeat
+}
+#rt .jump:first-of-type{top:6%;transform:rotate(-90deg)}
+#rt .jump:last-of-type{bottom:1%;transform:rotate(90deg)}
+#rt .monitor .jump:disabled{opacity:1;cursor:default}
 
 
 
+#rt #entries h2 button{
+  display:flex;align-items:center;justify-content:space-between;position:static;
+  width:100%;height:100%;padding:0 1.45cqw 0 3.55cqw;color:inherit;font:inherit
+}
+#rt #entries h2 button:after{
+  content:"";width:1.22cqw;height:54%;background:url(rt-art/journal/collapse.png) center/contain no-repeat
+}
+#rt #entries h2 button[aria-expanded=false]:after{transform:rotate(180deg)}
+#rt #entries button[data-index][hidden],#rt #entries button img[hidden]{display:none}
+#rt nav .lens:after{
+  content:"";position:absolute;bottom:0;left:46%;width:8%;height:20%;
+  background:url(rt-art/journal/lens-bottom.png) center/contain no-repeat
+}
+#rt nav button[aria-current=page]{color:#735029}
 
-#rt aside h2{color:#f4dfb2}
-#rt #entries button[data-index="4"] img,#rt #entries button[data-index="5"] img{object-fit:contain}
-#rt #entries button[aria-pressed=true]:is([data-index="4"],[data-index="5"]) img{content:url(rt-art/JournalIcon_Quest_Monitor.png)}
-
-
+#rt #entries button[data-index][aria-pressed=true]{
+  position:relative;background:none
+}
+#rt #entries button[data-index][aria-pressed=true] span{opacity:0}
+#rt #entries .pantograph{
+  position:absolute;top:0;left:0;pointer-events:none;user-select:none;z-index:3;
+  width:0;height:0;transform-origin:0 0
+}
+#rt #entries .pantograph img{
+  position:absolute;left:0;top:0;width:auto;height:auto;max-width:none;
+  transform-origin:0 0
+}
+#rt #entries .pantograph span{
+  position:absolute;left:50px;top:0;width:414px;transform:translateY(-50%);
+  font:normal 28px/1.28 RTJournal,serif;color:#a3e179;white-space:nowrap
+}
