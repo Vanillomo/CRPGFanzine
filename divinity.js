@@ -78,7 +78,7 @@ function registerJournal({id,appId,entries,stories,heading,artCount,spread,lastP
         large.scrollTop = 0
       }
       content.replaceChildren(viewer)
-      get('footer').textContent = '第 '+pages.join('–')+' 页'
+      get('footer').textContent = '第 '+pages.map(n=>n+1).join('–')+' 页'
       if(spread.includes(entries[selected][2])){
         if(!entries.some(entry=>entry[2]===spread[1])){
           const nextPage = document.createElement('button')
@@ -111,7 +111,7 @@ function registerJournal({id,appId,entries,stories,heading,artCount,spread,lastP
       if(id==='dos' && i<artCount)return showDosArt()
       if(i<artCount)return showArt(spread.includes(page)?spread:[page])
       content.replaceChildren()
-      get('footer').textContent = author+'　 /　 第 '+page+'–'+(entries[i+1]?.[2]-1 || lastPage)+' 页'
+      get('footer').textContent = author+'　 /　 第 '+(page+1)+'–'+(entries[i+1]?.[2] || lastPage+1)+' 页'
       for(const paragraph of stories[i-artCount]){
         const p = document.createElement('p')
         p.textContent = paragraph

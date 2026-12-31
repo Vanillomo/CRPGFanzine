@@ -21,7 +21,8 @@ button:disabled{opacity:.32;cursor:default}
 .page:after{content:'';position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,#0004,transparent 4%)}
 .page:nth-child(even):after{transform:scaleX(-1)}
 .edge .page:after{display:none}
-#counter{font:16px Georgia;text-align:center;min-width:70px}
+#counter{font:16px Georgia,serif;text-align:center;width:122px;color:inherit;background:transparent;border:none;cursor:text;padding:6px}
+#counter:focus{outline:1px solid currentColor}
 #library{position:fixed;inset:0;overflow:auto;background:linear-gradient(#303843,#171c23);padding:4vh 5vw;color:#eef2f5}
 #library header{padding:0;margin-bottom:4vh}
 #grid{display:grid;grid-template-columns:repeat(4,1fr);gap:32px 4vw;max-width:1250px;margin:auto}
@@ -37,17 +38,10 @@ dialog button{position:fixed;right:12px;top:12px;background:#151515;color:white}
 <link rel="stylesheet" href="journal.css"><main>
 <header><strong>✴　CRPG 合志</strong><nav><button id="game" hidden></button><button id="choose">按游戏选 ↗</button></nav></header>
 <div id="stage"><div id="float"><div id="book"></div></div></div>
-<footer><button id="prev">← 上一页</button><span id="counter"></span><button id="next">下一页 →</button><button id="zoom">放大</button></footer>
+<footer><button id="prev">← 上一页</button><input id="counter" aria-label="输入页码，回车跳转，0 为封面，103 为封底" inputmode="numeric" autocomplete="off" title="输入 1–102 跳页，0 为封面，103 为封底"><button id="next">下一页 →</button><button id="zoom">放大</button></footer>
 </main>
 <section id="library" hidden><header><strong>所有游戏 · 8</strong><button id="back">返回书页</button></header><div id="grid"></div></section>
 <dialog><div id="detail"></div><button id="close">关闭 ×</button></dialog>
 <script src="dist/js/page-flip.browser.js"></script>
 <script src="reader.js"></script>
-<script src="stories.js"></script><script src="journal.js"></script><link rel="stylesheet" href="divinity.css"><script src="dos-text.js"></script><script src="divinity.js"></script></html>
-
-
-
-
-
-
-
+<script src="stories.js"></script><script src="journal.js"></script><link rel="stylesheet" href="divinity.css"><script src="dos-text.js"></script><script src="divinity.js"></script><link rel="stylesheet" href="wr.css"><script src="wr-art/text.js"></script><script src="wr.js"></script></html>

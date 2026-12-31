@@ -13,24 +13,37 @@ const stage = $('stage')
 const frame = $('float')
 const library = $('library')
 const modal = document.querySelector('dialog')
+// Keep original PDF references stable. The two inside covers are blank.
+const last = 104
 const source = n => 'pages/'+n+'.webp'
+function sheet(n){
+  if(n===1)return source('封面')
+  if(n===last)return source('封底')
+  if(n===2 || n===last-1)return null
+  return source(n-2)
+}
 let reader, single, current = 1
 function update(index) {
   current = index+1
-  const edge = current===1 || current===100
+  const edge = current===1 || current===last
   frame.classList.toggle('edge',edge)
   frame.style.transform = single || !edge ? '' : 'translateX('+(current===1?-25:25)+'%)'
-  $('counter').textContent = single || edge ? current+' / 100' : current+'–'+(current+1)+' / 100'
+  const right = index+1
+  $('counter').defaultValue = edge ? (current===1?'封面':'封底') : (right-1)+'–'+right+' / '+(last-2)
+  $('counter').value=$('counter').defaultValue
   $('prev').disabled = current===1
-  $('next').disabled = current===100
-  const section = games.find(([name,start])=>start===current || (!single && Math.floor(start/2)===Math.floor(current/2)))
+  $('next').disabled = current===last
+  // The right leaf is one page ahead of the original PDF numbering.
+  const section = !edge && games.find(([,start,id],i)=>
+    window.journals?.[id] && right>=start+1 && right<(games[i+1]?.[1]??last)+1)
   $('game').hidden = !section
   if(section) {
     $('game').textContent = section[0]+' ↗'
     $('game').onclick = ()=>openGame(section)
   }
-  for(let i=Math.max(1,current-3);i<=Math.min(100,current+5);i++){
-    document.querySelector('[data-number="'+i+'"]').firstElementChild.setAttribute('src',source(i))
+  for(let i=Math.max(1,current-3);i<=Math.min(last,current+5);i++){
+    const url=sheet(i)
+    if(url) document.querySelector('[data-number="'+i+'"]').firstElementChild.setAttribute('src',url)
   }
 }
 function layout(){
@@ -45,15 +58,16 @@ function layout(){
   const book = document.createElement('div')
   frame.replaceChildren(book)
   book.id='book'
-  for(let n=1;n<=100;n++){
+  for(let n=1;n<=last;n++){
     const page=document.createElement('div')
     page.className='page'
     page.dataset.number=n
     const image = new Image()
-    image.alt = '第 '+n+' 页'
+    image.alt = n===1?'封面':n===last?'封底':'第 '+(n-1)+' 页'
     image.draggable = false
     image.style.cssText = 'display:block;width:100%;height:100%;pointer-events:none'
-    page.append(image)
+    if(sheet(n)) page.append(image)
+    else page.style.backgroundColor='#fff'
     book.append(page)
   }
   reader=new St.PageFlip(book,{width:w,height:h,size:'stretch',minWidth:w,minHeight:1,maxWidth:w,maxHeight:h,
@@ -72,7 +86,7 @@ function openGame(game){
 }
 function goToPage(n){
   library.hidden=true
-  reader.turnToPage(n-1)
+  reader.turnToPage(n+1)
 }
 function showLibrary(){
   library.hidden=false
@@ -92,12 +106,14 @@ $('back').onclick=()=>library.hidden=true
 $('prev').onclick=()=>reader.flipPrev()
 $('next').onclick=()=>reader.flipNext()
 $('zoom').onclick=()=>{
-  const count=single || current===1 || current===100?1:2
+  const count=single || current===1 || current===last?1:2
   $('detail').replaceChildren()
   $('detail').style.cssText='display:flex;width:'+count*1310+'px'
   for(let i=0;i<count;i++){
     const img=new Image()
-    img.src=source(current+i)
+    const url=sheet(current+i)
+    if(url) img.src=url
+    else img.style.backgroundColor='#fff'
     img.style.width=100/count+'%'
     $('detail').append(img)
   }
@@ -105,6 +121,29 @@ $('zoom').onclick=()=>{
   modal.scrollTo(0,0)
 }
 $('close').onclick=()=>modal.close()
+const pageField=$('counter')
+pageField.onfocus=()=>pageField.select()
+pageField.onclick=()=>{if(pageField.value===pageField.defaultValue)pageField.select()}
+pageField.oninput=()=>pageField.setCustomValidity('')
+pageField.onblur=()=>{
+  pageField.value=pageField.defaultValue
+  pageField.setCustomValidity('')
+}
+pageField.onkeydown=e=>{
+  e.stopPropagation()
+  if(e.key==='Escape')pageField.blur()
+  if(e.key!=='Enter'||e.isComposing)return
+  const value=pageField.value.trim()
+  const number=Number(value)
+  if(!/^\d+$/.test(value)||number>last-1){
+    pageField.setCustomValidity('请输入 0–103，0 为封面，103 为封底')
+    pageField.reportValidity()
+    pageField.select()
+    return
+  }
+  pageField.blur()
+  reader.turnToPage(number)
+}
 document.onkeydown=e=>{
   if(modal.open)return
   if(e.key==='Escape')library.hidden=true
@@ -118,8 +157,3 @@ window.onresize=()=>{
   timer=setTimeout(layout,180)
 }
 layout()
-
-
-
-
-
