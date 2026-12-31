@@ -34,7 +34,7 @@
 #rt article:before{background-image:url(rt-art/PadLogoBottom.png);width:10%;height:7.4%;bottom:3%;left:45%}
 #rt article:after{background-image:url(rt-art/PadOneStamp.png);width:5.1%;height:18%;bottom:-7%;left:76%}
 #rt nav{position:absolute;inset:3.3% 30.3% auto 31.1%;height:7%;gap:0;color:#391900;touch-action:none;user-select:none}
-#rt nav button{position:relative;z-index:2;font:normal min(3.85cqh,2.36cqw) RTJournal,serif;letter-spacing:.045em;width:33.333%;height:100%;padding:0}
+#rt nav button{position:relative;z-index:2;font:normal min(3.85cqh,2.36cqw) RTJournal,serif;letter-spacing:.045em;width:33.333%;height:100%;padding:0;padding-block-start:calc(.17em + 4px)}
 #rt nav .lens{
   position:absolute;left:0;width:33.333%;height:158%;pointer-events:none;z-index:1;
   background:url(rt-art/PadLens.png) center/107% 100% no-repeat;
@@ -65,7 +65,11 @@
   background:url(rt-art/PadEarTile.png) bottom center/90% 4% no-repeat
 }
 #rt #entries button[data-index] img{width:2.76cqw;height:69%;object-fit:contain}
-#rt #entries button[data-index]:hover{background:url("rt-art/PadShowCompleteBack (1).png") center/100% 100% no-repeat}
+#rt #entries button[data-index][aria-pressed=false]:hover{position:relative}
+#rt #entries button[data-index][aria-pressed=false]:hover::before{
+  content:"";position:absolute;inset:8% 5%;pointer-events:none;
+  background:url(rt-art/journal/paper-title.png) center/100% 100% no-repeat;opacity:.22
+}
 
 
 #rt .monitor{
