@@ -6,7 +6,7 @@ const games = [
   ['正义之怒',52,1184370],
   ['龙腾世纪',66,null,67],
   ['质量效应',84,1328670],
-  ['异域镇魂曲',91,null,92]
+  ['异域镇魂曲',91,466300,null,95]
 ]
 const $ = id => document.getElementById(id)
 const stage = $('stage')
@@ -34,12 +34,12 @@ function update(index) {
   $('prev').disabled = current===1
   $('next').disabled = current===last
   // The right leaf is one page ahead of the original PDF numbering.
-  const section = !edge && games.find(([,start,id],i)=>
-    window.journals?.[id] && right>=start+1 && right<(games[i+1]?.[1]??last)+1)
+  const section = !edge && games.find(([,start,id,,end],i)=>
+    window.journals?.[id] && right>=start+1 && right<=(end!==undefined?end+1:games[i+1]?.[1]??last))
   $('game').hidden = !section
   if(section) {
     $('game').textContent = section[0]+' ↗'
-    $('game').onclick = ()=>openGame(section)
+    $('game').onclick = ()=>openGame(section,right-1)
   }
   for(let i=Math.max(1,current-3);i<=Math.min(last,current+5);i++){
     const url=sheet(i)
@@ -76,12 +76,12 @@ function layout(){
   reader.loadFromHTML(Array.from(book.children))
   update(reader.getCurrentPageIndex())
 }
-function openGame(game){
+function openGame(game,originalPage){
   const [name,start,id]=game
   library.hidden=true
   // Register a journal renderer by Steam ID or section name.
   const journal=window.journals?.[id || name]
-  if(journal) return journal({name,start,showLibrary,goToPage})
+  if(journal) return journal({name,start,showLibrary,goToPage,originalPage})
   goToPage(start)
 }
 function goToPage(n){
