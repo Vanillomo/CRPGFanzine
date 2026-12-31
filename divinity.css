@@ -68,10 +68,10 @@
 #dos button.quit:hover{background-image:url(dos-art/journal-303.png)}
 #dos button.quit:active{background-image:url(dos-art/journal-305.png)}
 #dos .large{width:min(98vw,1500px);height:98vh;overflow:auto;background:url(dos-art/menu-82.png) center/165% 170%}
-#dos .large div{display:flex}
-#dos .large img{width:100%;max-width:1050px;margin:auto}
-#dos .large img{max-width:none}
-#dos .large button{position:fixed;right:1vw;top:1vh;width:9em;height:2.4em}
+
+
+
+
 
 
 
@@ -95,3 +95,5 @@
 #dos .bookScroll .track button:hover,#dos .bookScroll .track button:active{background-image:url(dos-art/journal-25.png)}
 #dos .bookScroll .track button:active{cursor:grabbing}
 #dos .bookScroll button:disabled{opacity:1;cursor:default}
+#dos .artTools button{font-family:'Microsoft YaHei',sans-serif}
+

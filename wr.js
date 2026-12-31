@@ -47,7 +47,6 @@
   panel.oncancel=()=>showLibrary()
   find('.exit').onclick=find('nav button:last-child').onclick=back
   find('nav button:nth-child(2)').onclick=()=>{panel.close();goToPage(works[current][1])}
-  zoom.querySelector('button').onclick=()=>zoom.close()
   function select(i){
    current=i
    const [author,page]=works[i]
@@ -75,24 +74,7 @@
     view.append(img)
    }
    view.onclick=()=>{
-    const area=zoom.querySelector('div')
-    area.replaceChildren(...Array.from(view.children,img=>img.cloneNode()))
-    zoom.showModal()
-    area.dataset.fit='false'
-    area.scrollTo(0,0)
-    area.onpointerdown=e=>{
-     e.preventDefault()
-     area.setPointerCapture(e.pointerId)
-     const x=e.clientX+area.scrollLeft,y=e.clientY+area.scrollTop
-     area.onpointermove=m=>area.scrollTo(x-m.clientX,y-m.clientY)
-     area.onpointerup=up=>{
-      if(Math.hypot(up.clientX-e.clientX,up.clientY-e.clientY)>4)return
-      const xRatio=x/area.scrollWidth,yRatio=y/area.scrollHeight
-      area.dataset.fit=String(area.dataset.fit!=='true')
-      area.scrollTo(xRatio*area.scrollWidth-up.clientX,yRatio*area.scrollHeight-up.clientY)
-     }
-    }
-    area.onlostpointercapture=()=>{area.onpointermove=null;area.onpointerup=null}
+    openJournalArt(zoom,view.children)
    }
    content.append(view)
   }

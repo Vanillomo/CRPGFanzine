@@ -10,7 +10,7 @@
 #wr nav button{width:33.333%;background:url(wr-art/UI_BackgroundTableTopMenuSelector.png) right center/auto 68% no-repeat}
 #wr nav button:first-child{background:url(wr-art/UI_TopMenuActive.png) center/100% 100% no-repeat;color:#e2d3ce}
 #wr nav button:hover{color:white}
-#wr .exit,#wr dialog button{position:absolute;left:97%;top:1.3%;width:2.45%;aspect-ratio:1;background:url(wr-art/UI_Inventory_CloseButton_Default.png) center/contain no-repeat;z-index:3}
+#wr .exit{position:absolute;left:97%;top:1.3%;width:2.45%;aspect-ratio:1;background:url(wr-art/UI_Inventory_CloseButton_Default.png) center/contain no-repeat;z-index:3}
 #wr aside{position:absolute;left:3%;width:27.6%;top:9%;bottom:10%;overflow:auto;scrollbar-width:none}
 #wr aside:before{inset:0;background:url(wr-art/UI_Journal_art09.png) bottom left/100% auto no-repeat,url(wr-art/UI_Journal_BigMenu_Border.png) top/100% auto no-repeat;opacity:.22}
 #wr h3{position:relative;font:1.6cqw/1.5 WrJournal,serif;margin:1cqw 0 .3cqw;padding-left:3cqw;isolation:isolate}
@@ -32,17 +32,17 @@
 #wr .picture{display:flex;justify-content:center;align-items:center;width:100%;height:42cqw;cursor:zoom-in}
 #wr .picture img{width:auto;max-height:100%;max-width:100%;object-fit:contain}
 #wr .picture img:not(:only-child){max-width:50%}
-#wr dialog div{display:flex;overflow:auto;height:100%;cursor:grab;touch-action:none}
-#wr dialog div:active{cursor:grabbing}
+
+
 #wr dialog img{flex:none;max-width:none;margin:auto 0}
 #wr dialog img:first-child{margin-left:auto}
 #wr dialog img:last-child{margin-right:auto}
 
-#wr dialog div[data-fit=true] img{max-width:100%;max-height:100%;object-fit:contain}
-#wr dialog div[data-fit=true] img:not(:only-child){max-width:50%}
-#wr dialog div[data-fit=true]{cursor:zoom-in}
-#wr dialog div[data-fit=false]{cursor:zoom-out}
-#wr dialog div:active{cursor:grabbing}
+
+
+
+
+
 
 #wr aside button[aria-pressed=true]:before{opacity:1}
 #wr h3{margin:1.2cqw 0 .45cqw}
@@ -60,5 +60,17 @@
 #wr article:before{bottom:6%;opacity:.075}
 #wr aside button:hover:before{background-image:url(wr-art/UI_Journal_BigMenuPoint.png)}
 #wr aside button:after{content:"";position:absolute;left:7.4%;top:0;height:100%;width:.25cqw;background:url(wr-art/JournalDarkLine.png) center/100% 100% no-repeat;pointer-events:none}
-
+#wr dialog[open],#dos dialog.large[open]{display:flex;flex-direction:column;overflow:hidden;padding:0}
+#wr .artTools,#dos .artTools{display:flex;justify-content:center;align-items:center;gap:8px;flex:none;height:clamp(54px,8vh,80px)}
+#wr .artTools{background:url(wr-art/UI_BackgroundTable.png) center top/100% 1500% no-repeat}
+#wr .artTools button,#dos .artTools button{position:static;inset:auto;width:7em;height:2.6em;font:clamp(15px,1.1vw,22px) WrJournal,serif}
+#wr .artTools button{color:#dbc6ab;background:url(wr-art/UI_BackgroundTableTopMenuSelector.png) right center/auto 78% no-repeat}
+#wr .artTools button:hover{background:url(wr-art/UI_TopMenuActive.png) center/100% 100% no-repeat;color:white}
+#wr .artTools button:disabled,#dos .artTools button:disabled{opacity:.48;cursor:default}
+#wr .artTools output,#dos .artTools output{width:5em;text-align:center;font:18px Georgia;color:#ead8bb}
+#wr .artArea,#dos .artArea{flex:1;min-height:0;overflow:auto;display:flex;touch-action:none;cursor:grab;overscroll-behavior:contain}
+#wr .artArea:active,#dos .artArea:active{cursor:grabbing}
+#wr .artArea img,#dos .artArea img{max-width:none;max-height:none;flex:none;height:auto;align-self:center;margin:auto 0}
+#wr .artArea img:first-child,#dos .artArea img:first-child{margin-left:auto}
+#wr .artArea img:last-child,#dos .artArea img:last-child{margin-right:auto}
 

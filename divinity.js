@@ -53,9 +53,7 @@ function registerJournal({id,appId,entries,stories,heading,artCount,spread,lastP
       img.alt=author+' · '+title
       viewer.append(img)
       viewer.onclick=()=>{
-        large.querySelector('div').replaceChildren(img.cloneNode())
-        large.showModal()
-        large.scrollTop=0
+        openJournalArt(large,[img])
       }
       content.replaceChildren(viewer)
       get('footer').replaceChildren()
@@ -73,9 +71,7 @@ function registerJournal({id,appId,entries,stories,heading,artCount,spread,lastP
         viewer.append(img)
       }
       viewer.onclick = () => {
-        large.querySelector('div').replaceChildren(...Array.from(viewer.children,img=>img.cloneNode()))
-        large.showModal()
-        large.scrollTop = 0
+        openJournalArt(large,viewer.children)
       }
       content.replaceChildren(viewer)
       get('footer').textContent = '第 '+pages.map(n=>n+1).join('–')+' 页'
