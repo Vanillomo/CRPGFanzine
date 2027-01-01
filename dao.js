@@ -1,12 +1,17 @@
 (()=>{
-  // Original PDF leaves. The five comic pages form one ordered work.
+  // Original PDF leaves. The six comic pages form one ordered work.
   const items=[
     ['六元','图',67,67],
-    ['梅','图',68,72],
-    ['莫凉','图1',73,73],
-    ['莫凉','图2',74,74],
-    ['AB','图1',75,75],
-    ['AB','图2',76,76],
+    ['梅','图1',68,68],
+    ['梅','图2',69,69],
+    ['梅','图3',70,70],
+    ['梅','图4',71,71],
+    ['梅','图5',72,72],
+    ['梅','图6',73,73],
+    ['莫凉','图1',74,74],
+    ['莫凉','图2',75,75],
+    ['AB','图1',76,76],
+    ['AB','图2',77,77],
     ['gunlock','未解明的',78,83]
   ].map(([author,title,start,end])=>({author,title,start,end}))
 
@@ -40,6 +45,7 @@
       row.setAttribute('aria-pressed',on)
       if(on)row.closest('details').open=true
     }
+    entries.querySelector('[aria-pressed=true]').scrollIntoView({block:'nearest'})
     const pos=items.indexOf(work)
     find('[data-prev]').disabled=pos===0 && page===work.start
     find('[data-next]').disabled=pos===items.length-1 && (isText(work)||page===work.end)
@@ -51,7 +57,7 @@
       }
       return
     }
-    find('h2').textContent=work.author+' / '+(work.start===68?'图'+(page-work.start+1)+' / 5':work.title)
+    find('h2').textContent=work.author+' / '+work.title
     const view=document.createElement('button')
     view.className='preview'
     const img=new Image()
@@ -79,13 +85,9 @@
       entries.append(group)
     }
     display(work,leaf)
-    entries.scrollTop=0
+
   }
   function move(step){
-    if(!isText(current) && page+step>=current.start && page+step<=current.end){
-      display(current,page+step)
-      return
-    }
     const next=items[items.indexOf(current)+step]
     if(next)display(next,step<0&&!isText(next)?next.end:next.start)
   }
@@ -99,5 +101,8 @@
     const matching=items.find(w=>w.start<=originalPage && originalPage<=w.end)
     buildCatalog(matching||current,matching?originalPage:page)
     panel.showModal()
+    entries.querySelector('[aria-pressed=true]').scrollIntoView({block:'nearest'})
   }
 })()
+
+
