@@ -1,0 +1,59 @@
+#bgJournal,#bgJournal dialog{
+  color-scheme:dark; background:transparent; margin:auto; padding:0; border:0;
+  width:100vw;height:100dvh;overflow:hidden;font:clamp(16px,1.17vw,28px)/1.46 "SimSun",serif;
+  color:#af8768
+}
+#bgJournal::backdrop,#bgJournal dialog::backdrop{
+  background:url(bg-journal/standardBG.webp) center/cover no-repeat;
+  filter:brightness(1.75)
+}
+#bgJournal article{position:relative;margin:auto;width:min(100vw,166dvh);height:100%;container-type:size}
+#bgJournal button{position:static;inset:auto;color:inherit;background:none;padding:0;border:0;border-radius:0;font:inherit}
+#bgJournal nav{display:flex;justify-content:center;align-items:start;height:9%;margin:auto;gap:0;padding:0;background:url(bg-journal/nav_bg_5tabs.png) top center/100% 4.48cqw no-repeat}
+#bgJournal nav button{width:15%;height:100%;padding-top:1.5cqw;color:#cbac95;font-size:1.23cqw;background:url(bg-journal/tabNav_default_d.png) center top/100% 100% no-repeat}
+#bgJournal nav button:hover{background-image:url(bg-journal/tabNav_default_h.png)}
+#bgJournal nav button[aria-current]{background-image:url(bg-journal/tabNav_selected_d.png)}
+#bgJournal nav button[aria-current]:hover{background-image:url(bg-journal/tabNav_selected_h.png)}
+#bgJournal nav img{display:inline-block;width:1.15em;vertical-align:middle;margin-right:.35em}
+#bgJournal nav button[aria-current],#bgJournal nav button:hover{color:#fff2b3}
+#bgJournal [data-exit]{position:absolute;right:1%;top:1%;width:1.5cqw;aspect-ratio:1;background:url(bg-journal/btn_close_d.png) center/contain no-repeat}
+#bgJournal [data-exit]:hover{background-image:url(bg-journal/btn_close_h.png)}
+#bgJournal aside{position:absolute;inset:11% 47% 8% 14.8%;font-size:1.18cqw}
+#bgJournal h1,#bgJournal h2{font-weight:normal;margin:0;color:#fff}
+#bgJournal h1{font-size:2.06cqw}
+#bgJournal .quests{margin-top:2.9cqw;overflow:auto;max-height:calc(100% - 6cqw);scrollbar-width:none}
+#bgJournal summary{cursor:pointer;color:#e7dcc9;padding:.2em 0 .1em .35em;width:fit-content}
+#bgJournal summary::marker{color:#cbac95;font-size:.88em}
+#bgJournal details+details{margin-top:.6em}
+#bgJournal .quests button{position:relative;display:block;width:100%;text-align:left;padding:.12em 2em .12em 3.1cqw;color:#af8768;isolation:isolate}
+#bgJournal .quests button[aria-pressed=true],#bgJournal .quests button:hover{color:#fff}
+#bgJournal .quests button[hidden]{display:none}
+#bgJournal .quests button[aria-pressed=true]:before,#bgJournal .quests button:hover:before{
+  content:'';position:absolute;inset:0;z-index:-1;border-image:url(bg-journal/li_active.png) 22 180 fill stretch;
+  border-width:.54cqw 4.5cqw;border-style:solid;border-color:transparent;opacity:.2;pointer-events:none
+}
+#bgJournal section{position:absolute;inset:20.5% 7% 8% 57%;display:flex;flex-direction:column;font-size:1.19cqw}
+#bgJournal h2{font-size:1.58cqw;line-height:1.35}
+#bgJournal .byline{margin:1.4cqw 0 1cqw;display:flex;align-items:center;gap:.55em}
+#bgJournal .byline:before{content:'';width:.8em;height:.8em;background:url(bg-journal/c_bullet_big.png) center/contain no-repeat}
+#bgJournal .entry:has(p){padding-right:1.9cqw}
+#bgJournal .questScroll:not([hidden]){display:flex;flex-direction:column;position:absolute;right:0;top:6.4cqw;bottom:0;width:.92cqw;align-items:center}
+#bgJournal .questScroll button{width:100%;aspect-ratio:1;background:center/contain no-repeat}
+#bgJournal [data-up]{background-image:url(bg-journal/scroll_up_d.png)}
+#bgJournal [data-up]:hover{background-image:url(bg-journal/scroll_up_h.png)}
+#bgJournal [data-down]{background-image:url(bg-journal/scroll_down_d.png)}
+#bgJournal [data-down]:hover{background-image:url(bg-journal/scroll_down_h.png)}
+#bgJournal .track{position:relative;flex:1;width:100%;cursor:pointer}
+#bgJournal .track .grip{position:absolute;inset:0 auto auto 0;touch-action:none;cursor:grab;aspect-ratio:auto;background:none;border-image:url(bg-journal/scroll_btnSelected_d.png) 6 10 fill stretch;border-width:.27cqw .46cqw;border-style:solid;border-color:transparent}
+#bgJournal .track .grip:hover{border-image-source:url(bg-journal/scroll_btnSelected_h.png)}
+#bgJournal .entry{flex:1;min-height:0;overflow:auto;overscroll-behavior:contain;scrollbar-width:none}
+#bgJournal p{margin:0 0 .9em;text-indent:2em}
+#bgJournal .illustration{width:100%;height:100%;display:flex;align-items:flex-start;cursor:zoom-in}
+#bgJournal .illustration img{max-height:100%;width:auto;object-fit:contain}
+#bgJournal dialog[open]{display:flex;flex-direction:column}
+#bgJournal .artTools{flex:none;height:8vh;justify-content:center;padding:0;gap:2vw}
+#bgJournal .artTools button{font-size:clamp(16px,1.16vw,26px);padding:.35em .6em}
+#bgJournal .artTools button:hover{color:#fff2b3}
+#bgJournal .artArea{display:flex;min-height:0;overflow:auto;flex:1;cursor:grab;touch-action:none;overscroll-behavior:contain}
+#bgJournal .artArea img{max-width:none;flex:none;margin:auto}
+#bgJournal .artArea:active{cursor:grabbing}

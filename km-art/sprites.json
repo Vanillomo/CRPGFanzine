@@ -1,0 +1,236 @@
+{
+  "ServiceWindow_TableBackGruond_3840_2022": [
+    4,
+    410,
+    [
+      2048,
+      1024
+    ],
+    "Vector4f(0.0, 0.0, 0.0, 0.0)"
+  ],
+  "ServiceWindow_MenuBackGround": [
+    9,
+    236,
+    [
+      2048,
+      74
+    ],
+    "Vector4f(68.26667022705078, 0.0, 68.26667022705078, 0.0)"
+  ],
+  "Inventory_Book_Clear": [
+    4,
+    551,
+    [
+      2048,
+      1095
+    ],
+    "Vector4f(0.0, 0.0, 0.0, 0.0)"
+  ],
+  "Papers": [
+    6,
+    319,
+    [
+      1024,
+      1024
+    ],
+    "Vector4f(0.0, 0.0, 0.0, 0.0)"
+  ],
+  "LinziSign": [
+    4,
+    444,
+    [
+      143,
+      141
+    ],
+    "Vector4f(0.0, 0.0, 0.0, 0.0)"
+  ],
+  "frame_topmenu": [
+    9,
+    182,
+    [
+      696,
+      133
+    ],
+    "Vector4f(0.0, 0.0, 0.0, 0.0)"
+  ],
+  "point_topmenu": [
+    9,
+    180,
+    [
+      36,
+      36
+    ],
+    "Vector4f(0.0, 0.0, 0.0, 0.0)"
+  ],
+  "button_esc": [
+    9,
+    154,
+    [
+      107,
+      107
+    ],
+    "Vector4f(0.0, 0.0, 0.0, 0.0)"
+  ],
+  "button_esc_back": [
+    9,
+    143,
+    [
+      143,
+      137
+    ],
+    "Vector4f(0.0, 0.0, 0.0, 0.0)"
+  ],
+  "button_esc_hover": [
+    9,
+    265,
+    [
+      107,
+      107
+    ],
+    "Vector4f(0.0, 0.0, 0.0, 0.0)"
+  ],
+  "journal_back1": [
+    4,
+    611,
+    [
+      1024,
+      346
+    ],
+    "Vector4f(0.0, 0.0, 0.0, 0.0)"
+  ],
+  "journal_back2": [
+    4,
+    427,
+    [
+      143,
+      204
+    ],
+    "Vector4f(0.0, 0.0, 0.0, 0.0)"
+  ],
+  "journal_back3": [
+    6,
+    212,
+    [
+      1318,
+      621
+    ],
+    "Vector4f(0.0, 0.0, 0.0, 0.0)"
+  ],
+  "journal_backbottom": [
+    6,
+    235,
+    [
+      474,
+      126
+    ],
+    "Vector4f(0.0, 0.0, 0.0, 0.0)"
+  ],
+  "journal_backbottom2": [
+    6,
+    197,
+    [
+      137,
+      144
+    ],
+    "Vector4f(0.0, 0.0, 0.0, 0.0)"
+  ],
+  "journal_globallistactive": [
+    4,
+    618,
+    [
+      1066,
+      102
+    ],
+    "Vector4f(128.0, 44.0, 128.0, 44.0)"
+  ],
+  "journal_globallistnoactive": [
+    4,
+    577,
+    [
+      1066,
+      102
+    ],
+    "Vector4f(128.0, 44.0, 128.0, 44.0)"
+  ],
+  "journal_listactive": [
+    6,
+    282,
+    [
+      1030,
+      74
+    ],
+    "Vector4f(44.0, 32.0, 44.0, 32.0)"
+  ],
+  "journal_listnoactive": [
+    6,
+    273,
+    [
+      1006,
+      70
+    ],
+    "Vector4f(44.0, 22.0, 44.0, 22.0)"
+  ],
+  "journal_listnoactive_higlight": [
+    6,
+    239,
+    [
+      657,
+      70
+    ],
+    "Vector4f(44.0, 22.0, 44.0, 22.0)"
+  ],
+  "journal_arrowactive": [
+    6,
+    311,
+    [
+      36,
+      23
+    ],
+    "Vector4f(0.0, 0.0, 0.0, 0.0)"
+  ],
+  "journal_arrownoactive": [
+    6,
+    222,
+    [
+      23,
+      36
+    ],
+    "Vector4f(0.0, 0.0, 0.0, 0.0)"
+  ],
+  "journal_pointactive": [
+    6,
+    213,
+    [
+      23,
+      23
+    ],
+    "Vector4f(0.0, 0.0, 0.0, 0.0)"
+  ],
+  "journal_pointnoactive": [
+    6,
+    348,
+    [
+      23,
+      23
+    ],
+    "Vector4f(0.0, 0.0, 0.0, 0.0)"
+  ],
+  "journal_arrowactiveright": [
+    6,
+    332,
+    [
+      57,
+      46
+    ],
+    "Vector4f(0.0, 0.0, 0.0, 0.0)"
+  ],
+  "back_blockscroll": [
+    4,
+    452,
+    [
+      177,
+      226
+    ],
+    "Vector4f(29.0, 44.0, 29.0, 42.0)"
+  ]
+}

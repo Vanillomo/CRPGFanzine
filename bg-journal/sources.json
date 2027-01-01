@@ -1,0 +1,293 @@
+{
+  "btn_small_round_d": [
+    "Public/Game/GUI/Assets/Buttons/btn_small_round_d.DDS",
+    [
+      52,
+      52
+    ],
+    "a9b899accc3993554f832e9713d19e36a6ce0b1e98e0c40d6030318108547475"
+  ],
+  "btn_small_round_h": [
+    "Public/Game/GUI/Assets/Buttons/btn_small_round_h.DDS",
+    [
+      52,
+      52
+    ],
+    "203ec54233db563b3a62aeb3f0f7ac028eccfb1b9c0289c6ca262f19fbf02bdd"
+  ],
+  "btn_small_round_p": [
+    "Public/Game/GUI/Assets/Buttons/btn_small_round_p.DDS",
+    [
+      52,
+      52
+    ],
+    "203ec54233db563b3a62aeb3f0f7ac028eccfb1b9c0289c6ca262f19fbf02bdd"
+  ],
+  "ico_tick_active_d": [
+    "Public/Game/GUI/Assets/Buttons/ico_tick_active_d.DDS",
+    [
+      44,
+      44
+    ],
+    "775281df61754b7c2b785d1d1c9e48a28f37caf6325b976ce9c4564221430499"
+  ],
+  "ico_questDone": [
+    "Public/Game/GUI/Assets/Journal/ico_questDone.DDS",
+    [
+      96,
+      100
+    ],
+    "94e42ab88d54d8372633308e671720c6ae826004ac75ced8bdb67f6ce245b39a"
+  ],
+  "li_active": [
+    "Public/Game/GUI/Assets/Journal/li_active.DDS",
+    [
+      1144,
+      96
+    ],
+    "f9be3ea2f8aba024b0bc4cf7a0906b4f095c9d59cfbad34ca748c4501e1c805f"
+  ],
+  "ico_closeCross": [
+    "Public/Game/GUI/Assets/Shared/ico_closeCross.DDS",
+    [
+      32,
+      32
+    ],
+    "66529fbf84d8e1373de9ef96c38bf569b0b13006f1287dcc13c3db16cd0a0571"
+  ],
+  "ico_closeCross_h": [
+    "Public/Game/GUI/Assets/Shared/ico_closeCross_h.DDS",
+    [
+      32,
+      32
+    ],
+    "14de6447f4484ad851c6e9104e4c72b9b6f84237de59785dc3630ab443f10934"
+  ],
+  "ico_journal_active": [
+    "Public/Game/GUI/Assets/Shared/ico_journal_active.DDS",
+    [
+      48,
+      48
+    ],
+    "f323de878a55725736634d4b5a5704927a5db56fb3cf8a3710345b53702ba517"
+  ],
+  "c_bullet_big": [
+    "Public/Game/GUI/Assets/Shared_c/c_bullet_big.DDS",
+    [
+      28,
+      28
+    ],
+    "4ed0f13372df1a7f57c5616c176c2cc12be640f536c76f38bb1f9bc3a8de646c"
+  ],
+  "6": [
+    "CRPGFanzineFinal.pdf",
+    4,
+    250
+  ],
+  "7": [
+    "CRPGFanzineFinal.pdf",
+    4,
+    251
+  ],
+  "8": [
+    "CRPGFanzineFinal.pdf",
+    5,
+    253
+  ],
+  "9": [
+    "CRPGFanzineFinal.pdf",
+    5,
+    254
+  ],
+  "10": [
+    "CRPGFanzineFinal.pdf",
+    6,
+    228
+  ],
+  "11": [
+    "CRPGFanzineFinal.pdf",
+    6,
+    229
+  ],
+  "12": [
+    "CRPGFanzineFinal.pdf",
+    7,
+    231
+  ],
+  "btn_close_d": [
+    "Public/Game/GUI/Assets/Buttons/btn_close_d.DDS",
+    [
+      28,
+      28
+    ],
+    "c5f0e7dfae53ffa3a38637681e75711e125751a53fa74d4fb731a80b9b3e1379"
+  ],
+  "btn_close_h": [
+    "Public/Game/GUI/Assets/Buttons/btn_close_h.DDS",
+    [
+      28,
+      28
+    ],
+    "6cb59d7e229ab1506fda423f3892b11d6005d7c465a6560d626753ec2967138f"
+  ],
+  "nav_bg_5tabs": [
+    "Public/Game/GUI/Assets/Buttons/nav_bg_5tabs.DDS",
+    [
+      3840,
+      172
+    ],
+    "cf14b545782e37c9662ec2fff8b623193313efa1c6bf32ea843c07aee98b12d6"
+  ],
+  "nav_bg_sideFiller": [
+    "Public/Game/GUI/Assets/Buttons/nav_bg_sideFiller.DDS",
+    [
+      4,
+      172
+    ],
+    "268147d3aecccdf2e11102043f3a7f7fb1daaba3c7daaa135677e301d7de1a70"
+  ],
+  "tabNav_default_d": [
+    "Public/Game/GUI/Assets/Buttons/tabNav_default_d.DDS",
+    [
+      544,
+      220
+    ],
+    "4434214f4eb7f55878aab655f87b149a8494107f0c4bf81eee0cc7f8b259b9d6"
+  ],
+  "tabNav_default_h": [
+    "Public/Game/GUI/Assets/Buttons/tabNav_default_h.DDS",
+    [
+      544,
+      220
+    ],
+    "72105ac5e71523d40f3b0ddea11f711bb6ab5a699eb0ce2f81e16e92eff56dff"
+  ],
+  "tabNav_selected_d": [
+    "Public/Game/GUI/Assets/Buttons/tabNav_selected_d.DDS",
+    [
+      544,
+      220
+    ],
+    "9604c9f285a70a8663b7db9aacb227f56a37d15b2c46989332f54a8594c01dd4"
+  ],
+  "tabNav_selected_h": [
+    "Public/Game/GUI/Assets/Buttons/tabNav_selected_h.DDS",
+    [
+      544,
+      220
+    ],
+    "2fc87a42b396d32f3f2a7e94f38e0a385f491a966efca36897766f8120d71e44"
+  ],
+  "scroll_btn_d": [
+    "Public/Game/GUI/Assets/Scrollbars/scroll_btn_d.DDS",
+    [
+      28,
+      120
+    ],
+    "042ea48da368399f7b56553eddcedab8682f331b20335afaf554e7b66b97c858"
+  ],
+  "scroll_btn_dark_d": [
+    "Public/Game/GUI/Assets/Scrollbars/scroll_btn_dark_d.DDS",
+    [
+      20,
+      20
+    ],
+    "2f7cbe56167b635df0daf91c542413e151d09a0dfaa27f1ee8a11d282085d812"
+  ],
+  "scroll_btn_dark_h": [
+    "Public/Game/GUI/Assets/Scrollbars/scroll_btn_dark_h.DDS",
+    [
+      20,
+      20
+    ],
+    "b4cafc5c76fe10cb1f81510afc948dec234c0013eafac78e9d905549546f5301"
+  ],
+  "scroll_btn_h": [
+    "Public/Game/GUI/Assets/Scrollbars/scroll_btn_h.DDS",
+    [
+      28,
+      120
+    ],
+    "b9534aa4c6e058f76de357d7e7258be39deb9954ca7a283abf2960956426f4c9"
+  ],
+  "scroll_decor": [
+    "Public/Game/GUI/Assets/Scrollbars/scroll_decor.DDS",
+    [
+      60,
+      56
+    ],
+    "c278666e89718fb7f1beab14c95db3ec3e7bc830508a161f8f89a07f2c0bbf6f"
+  ],
+  "scroll_down_d": [
+    "Public/Game/GUI/Assets/Scrollbars/scroll_down_d.DDS",
+    [
+      20,
+      20
+    ],
+    "8de60770b4fcd731107bfb8c4f2fa37bfd99f825fe2cbfbfe1cdce3cf5a50534"
+  ],
+  "scroll_down_disabled": [
+    "Public/Game/GUI/Assets/Scrollbars/scroll_down_disabled.DDS",
+    [
+      20,
+      20
+    ],
+    "e3d531242928228a0de905d2a50dae9ad4cafd41222875bfccf7aad4d47986c5"
+  ],
+  "scroll_down_h": [
+    "Public/Game/GUI/Assets/Scrollbars/scroll_down_h.DDS",
+    [
+      20,
+      20
+    ],
+    "5e3ca1d9ede3883a6ef10cf8e71c19eee6b6c0ade053bcc2f945ac1e5ec864fb"
+  ],
+  "scroll_up_d": [
+    "Public/Game/GUI/Assets/Scrollbars/scroll_up_d.DDS",
+    [
+      20,
+      20
+    ],
+    "cb27eaaeafadeb1f6dc2a3e97dc5a362c0a9a954ca48607d1fa3d4e292c42bb9"
+  ],
+  "scroll_up_disabled": [
+    "Public/Game/GUI/Assets/Scrollbars/scroll_up_disabled.DDS",
+    [
+      20,
+      20
+    ],
+    "84585876ecb9d27e9f6aa8be163914900d2318a3d59c8a72926209061ba029cd"
+  ],
+  "scroll_up_h": [
+    "Public/Game/GUI/Assets/Scrollbars/scroll_up_h.DDS",
+    [
+      20,
+      20
+    ],
+    "01284a6e05db969d16f786081d363ab504c2f0663590d8cb536e77dedad94aec"
+  ],
+  "standardBG": [
+    "Public/Game/GUI/Assets/Shared/standardBG.DDS",
+    [
+      3840,
+      2160
+    ],
+    "ea4666de221944252d303ea1352121d9cf171f1a47126efc7b74f8d1abcca62c"
+  ],
+  "scroll_btnSelected_d": [
+    "Public/Game/GUI/Assets/Scrollbars/scroll_btnSelected_d.DDS",
+    [
+      20,
+      20
+    ],
+    "9eac8de24d5d79ee9dde3f229eb462b899c5988873f9a864cf4f4bdfbf246b98"
+  ],
+  "scroll_btnSelected_h": [
+    "Public/Game/GUI/Assets/Scrollbars/scroll_btnSelected_h.DDS",
+    [
+      20,
+      20
+    ],
+    "9ebd538ab038010779d6f7447f1ea1e692515d0d931a1632041d37cd2748db4b"
+  ]
+}

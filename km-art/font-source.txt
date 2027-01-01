@@ -1,0 +1,5 @@
+Pathfinder Kingmaker (Steam 640820, build 6757524)
+Kingmaker_Data/resources.assets | Font 109 | Source Han Serif SC
+Version 1.001;PS 1.001;hotconv 16.6.54;makeotf.lib2.5.65590
+SHA256: 35bcea18f39ee4c391ef7fb3882464e91d03d5266bcd04046022009fe15b4a1b
+SIL OFL 1.1. Subset renamed KMJournal.
