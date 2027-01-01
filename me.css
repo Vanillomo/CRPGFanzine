@@ -1,0 +1,26 @@
+#me,#me dialog{width:100vw;height:100dvh;overflow:hidden;background:#100f10;color:#ffc88c}
+#me section{position:absolute;inset:0;margin:auto;width:min(100vw,160dvh);height:min(100dvh,62.5vw);container-type:size;background:url(me-art/PC_SharedAssets_IF.png) right top 1%/50% 124% no-repeat}
+#me button{position:static;padding:0;background:transparent;color:inherit;border:none;font:inherit;cursor:pointer}
+#me h1,#me h2{position:absolute;margin:0;font-weight:500}
+#me h1{left:4.8%;top:6%;font-size:2.55cqw;color:#ceffa3}
+#me h2{left:58%;top:10%;font-size:1.5cqw}
+#me .tab{position:absolute;left:19%;top:14%;width:31%;height:7%;background:url(me-art/Journal_I3F.png) center/100% 100% no-repeat;color:#daffab;text-align:center;padding:1.8cqh 0 0 6cqw;font-size:1.4cqw}
+#me .catalog{position:absolute;left:4.8%;width:48.4%;top:20%;height:50.5%;padding:2cqh 0;background:url(me-art/Journal_I35.png) left top/4% 100% no-repeat}
+#me .catalog:after{content:"";position:absolute;inset:0;pointer-events:none;background:inherit;transform:scaleX(-1)}
+#me .catalog button{display:block;width:100%;height:12%;padding-left:6.7cqw;text-align:left;color:#c29369;font-size:1.23cqw}
+#me .catalog [aria-expanded=true]{background:url(me-art/Journal_I4C.png) center/100% 100% no-repeat;color:#ffce92}
+#me .catalog .leaf{width:88%;margin-left:2%;padding-left:12.5cqw}
+#me .catalog [aria-current=true],#me .catalog button:hover{background:url(me-art/Journal_I5A.png) center/100% 100% no-repeat;color:#ceffa3}
+#me .links{display:flex;position:absolute;left:11.3%;top:73.7%;width:32.6%;height:4%}
+#me .links button,#me .artTools button{width:50%;background:url(me-art/PC_SharedAssets_I3.png) center/100% 100% no-repeat;color:#ffe2ae;font-size:1.2cqw}
+#me .links button:hover,#me .artTools button:hover{background-image:url(me-art/PC_SharedAssets_I2.png)}
+#me .preview{position:absolute;left:56%;top:15%;width:36%;height:65%;cursor:zoom-in}
+#me .preview img{width:100%;height:100%;object-fit:contain}
+#me .exit{position:absolute;left:88%;top:83%;width:5%;height:5%;background:url(me-art/Journal_I52.png) center/contain no-repeat}
+#me dialog[open]{display:flex;flex-direction:column}
+#me .artTools{height:8vh;justify-content:center;padding:0}
+#me .artTools button{width:9vw;height:3vw;font-size:1.25vw}
+#me .artArea{display:flex;flex:1;overflow:auto;min-height:0;touch-action:none;cursor:grab}
+#me .artArea img{margin:auto;max-width:none;flex:none}
+
+
