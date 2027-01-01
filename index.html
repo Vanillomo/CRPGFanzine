@@ -6,7 +6,7 @@
 <style>
 *{box-sizing:border-box}
 body{margin:0;color:#e6d1a6;background:#100f10;font:15px "Microsoft YaHei",sans-serif}
-main{height:100dvh;display:grid;grid-template-rows:74px minmax(0,1fr) 80px;overflow:hidden;background:radial-gradient(ellipse at 50% 43%,#463827,#201b18 54%,#0c0b0d 90%)}
+main{height:100dvh;display:grid;grid-template-rows:minmax(0,1fr) 80px;overflow:hidden;background:radial-gradient(ellipse at 50% 43%,#463827,#201b18 54%,#0c0b0d 90%)}
 header,footer,nav{display:flex;align-items:center;justify-content:center;gap:12px}
 header{justify-content:space-between;padding:0 4vw}
 strong{font:18px Georgia,serif;letter-spacing:3px}
@@ -23,24 +23,25 @@ button:disabled{opacity:.32;cursor:default}
 .edge .page:after{display:none}
 #counter{font:16px Georgia,serif;text-align:center;width:122px;color:inherit;background:transparent;border:none;cursor:text;padding:6px}
 #counter:focus{outline:1px solid currentColor}
-#library{position:fixed;inset:0;overflow:auto;background:linear-gradient(#303843,#171c23);padding:4vh 5vw;color:#eef2f5}
-#library header{padding:0;margin-bottom:4vh}
-#grid{display:grid;grid-template-columns:repeat(4,1fr);gap:32px 4vw;max-width:1250px;margin:auto}
-#grid button{padding:0;border:none;transition:transform .2s}
-#grid button:hover{transform:translateY(-5px)}
-#grid img{display:block;width:100%;aspect-ratio:2/3;object-fit:cover;box-shadow:0 8px 14px #0008;margin-bottom:12px}
+#library{position:fixed;inset:0;overflow:auto;background:linear-gradient(#303843,#171c23);color:#eef2f5}
+#library:not([hidden]){display:grid;grid-template-columns:1.8fr 4.6fr;gap:5vw;align-items:center;align-content:safe center;margin:auto;padding:4vh 5vw;justify-content:center}
+#grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:3.6vh 2.2vw}
+#library button{padding:0;border:none;min-width:0;transition:transform .2s}
+#library button:hover{transform:translateY(-5px);background:none}
+#library img{display:block;width:100%;aspect-ratio:2/3;object-fit:cover;box-shadow:0 8px 14px #0008;margin-bottom:12px}
+#library #back img{aspect-ratio:2177/3089;margin-bottom:0}
+@media(min-width:761px){#library:not([hidden]){grid-template-columns:min(24vw,44vh) min(61vw,102vh)}}
 dialog{background:#111;border:0;padding:0;max-width:100vw;max-height:100dvh}
 dialog::backdrop{background:#09090af5}
 dialog img{max-width:100%;display:block}
 dialog button{position:fixed;right:12px;top:12px;background:#151515;color:white}
-@media(max-width:760px){#grid{grid-template-columns:repeat(2,1fr)}strong{font-size:14px;letter-spacing:1px}button{padding:9px 7px}footer,nav{gap:3px}footer{font-size:13px}}
+@media(max-width:760px){#library:not([hidden]){grid-template-columns:1fr}#library #back{width:50%;justify-self:center}#grid{grid-template-columns:repeat(2,1fr)}strong{font-size:14px;letter-spacing:1px}button{padding:9px 7px}footer,nav{gap:3px}footer{font-size:13px}}
 </style>
 <link rel="stylesheet" href="journal.css"><main>
-<header><strong>✴　CRPG 合志</strong><nav><button id="game" hidden></button><button id="choose">按游戏选 ↗</button></nav></header>
 <div id="stage"><div id="float"><div id="book"></div></div></div>
-<footer><button id="prev">← 上一页</button><input id="counter" aria-label="输入页码，回车跳转，0 为封面，103 为封底" inputmode="numeric" autocomplete="off" title="输入 1–102 跳页，0 为封面，103 为封底"><button id="next">下一页 →</button><button id="zoom">放大</button></footer>
+<footer><button id="choose">游戏库</button><button id="prev">← 上一页</button><input id="counter" aria-label="输入页码，回车跳转，0 为封面，103 为封底" inputmode="numeric" autocomplete="off" title="输入 1–102 跳页，0 为封面，103 为封底"><button id="next">下一页 →</button><button id="zoom">放大</button><button id="game" hidden></button></footer>
 </main>
-<section id="library" hidden><header><strong>所有游戏 · 8</strong><button id="back">返回书页</button></header><div id="grid"></div></section>
+<section id="library" aria-label="阅读入口"><button id="back" aria-label="打开电子书"><img src="pages/封面.webp" alt=""></button><div id="grid"></div></section>
 <dialog><div id="detail"></div><button id="close">关闭 ×</button></dialog>
 <script src="dist/js/page-flip.browser.js"></script>
 <script src="reader.js"></script>

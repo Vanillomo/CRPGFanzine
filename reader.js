@@ -1,9 +1,9 @@
 const games = [
-  ['博德之门 III',5,1086940],
-  ['神界：原罪 II',19,435150],
-  ['行商浪人',31,2186680],
-  ['拥王者',43,640820],
-  ['正义之怒',52,1184370],
+  ['博德之门3',5,1086940],
+  ['神界：原罪2',19,435150],
+  ['战锤40K：行商浪人',31,2186680],
+  ['开拓者：拥王者',43,640820],
+  ['开拓者：正义之怒',52,1184370],
   ['龙腾世纪',66,47810],
   ['质量效应',84,1328670],
   ['异域镇魂曲',91,466300,null,95]
@@ -91,7 +91,10 @@ function goToPage(n){
 function showLibrary(){
   library.hidden=false
 }
-for(const game of games){
+// The book uses PDF order for spread boundaries, independent of the library.
+const shelfOrder=[435150,1086940,47810,1328670,640820,1184370,2186680,466300]
+for(const idOnShelf of shelfOrder){
+  const game=games.find(g=>g[2]===idOnShelf)
   const [name,start,id,art]=game
   const button=document.createElement('button')
   const img=new Image()
@@ -146,7 +149,8 @@ pageField.onkeydown=e=>{
 }
 document.onkeydown=e=>{
   if(modal.open)return
-  if(e.key==='Escape')library.hidden=true
+  if(document.querySelector('dialog[open]'))return
+  if(e.key==='Escape' && library.hidden){showLibrary();return}
   if(!library.hidden)return
   if(e.key==='ArrowRight')$('next').click()
   if(e.key==='ArrowLeft')$('prev').click()
