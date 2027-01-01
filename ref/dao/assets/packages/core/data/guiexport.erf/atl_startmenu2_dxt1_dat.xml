@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<AtlasData>
+	<AtlasTexture Name="atl_startmenu2_dxt1_00.dds">
+		<SourceTexture Name="dxt1_cloud1a.jpg.dds" OffsetAndScale="0.000488 0.000488 0.999023 0.479492" OffsetAndScale_V2="0.000488 0.000488 0.999023 0.479492" AtlasSize="2048 2048" OriginalImageSize="2046 982"/>
+		<SourceTexture Name="dxt1_cloud1b.jpg.dds" OffsetAndScale="0.000488 0.480957 0.999023 0.479492" OffsetAndScale_V2="0.000488 0.480957 0.999023 0.479492" AtlasSize="2048 2048" OriginalImageSize="2046 982"/>
+	</AtlasTexture>
+	<AtlasTexture Name="atl_startmenu2_dxt1_01.dds">
+		<SourceTexture Name="dxt1_cloud1c.jpg.dds" OffsetAndScale="0.000488 0.000977 0.999023 0.959961" OffsetAndScale_V2="0.000488 0.000977 0.999023 0.959961" AtlasSize="2048 1024" OriginalImageSize="2046 983"/>
+	</AtlasTexture>
+	<AtlasTexture Name="atl_startmenu2_dxt1_02.dds">
+		<SourceTexture Name="dxt1_cloud2.png.dds" OffsetAndScale="0.000488 0.001953 0.999023 0.613281" OffsetAndScale_V2="0.000488 0.001953 0.999023 0.613281" AtlasSize="2048 512" OriginalImageSize="2046 314"/>
+	</AtlasTexture>
+</AtlasData>

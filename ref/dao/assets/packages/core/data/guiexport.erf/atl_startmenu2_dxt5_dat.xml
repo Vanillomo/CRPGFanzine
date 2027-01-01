@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<AtlasData>
+	<AtlasTexture Name="atl_startmenu2_dxt5_00.dds">
+		<SourceTexture Name="startmenu2_IF3.dds" OffsetAndScale="0.000488 0.000488 0.937500 0.174805" OffsetAndScale_V2="0.000488 0.000488 0.937500 0.174805" AtlasSize="2048 2048" OriginalImageSize="1920 358"/>
+		<SourceTexture Name="startmenu2_IE5.dds" OffsetAndScale="0.000488 0.176270 0.793945 0.174805" OffsetAndScale_V2="0.000488 0.176270 0.793945 0.174805" AtlasSize="2048 2048" OriginalImageSize="1626 358"/>
+		<SourceTexture Name="startmenu2_IF6.dds" OffsetAndScale="0.000488 0.352051 0.782227 0.240234" OffsetAndScale_V2="0.000488 0.352051 0.782227 0.240234" AtlasSize="2048 2048" OriginalImageSize="1602 492"/>
+		<SourceTexture Name="startmenu2_ID7.dds" OffsetAndScale="0.000488 0.593262 0.583008 0.254883" OffsetAndScale_V2="0.000488 0.593262 0.583008 0.254883" AtlasSize="2048 2048" OriginalImageSize="1194 522"/>
+		<SourceTexture Name="startmenu2_I84.dds" OffsetAndScale="0.584473 0.593262 0.352051 0.030273" OffsetAndScale_V2="0.584473 0.593262 0.352051 0.030273" AtlasSize="2048 2048" OriginalImageSize="721 62"/>
+		<SourceTexture Name="startmenu2_I8D.dds" OffsetAndScale="0.000488 0.849121 0.352051 0.030273" OffsetAndScale_V2="0.000488 0.849121 0.352051 0.030273" AtlasSize="2048 2048" OriginalImageSize="721 62"/>
+		<SourceTexture Name="startmenu2_IDD.dds" OffsetAndScale="0.584473 0.624512 0.296387 0.136230" OffsetAndScale_V2="0.584473 0.624512 0.296387 0.136230" AtlasSize="2048 2048" OriginalImageSize="607 279"/>
+		<SourceTexture Name="startmenu2_IB2.dds" OffsetAndScale="0.000488 0.880371 0.263672 0.051758" OffsetAndScale_V2="0.000488 0.880371 0.263672 0.051758" AtlasSize="2048 2048" OriginalImageSize="540 106"/>
+		<SourceTexture Name="startmenu2_IAB.dds" OffsetAndScale="0.795410 0.176270 0.126465 0.017090" OffsetAndScale_V2="0.795410 0.176270 0.126465 0.017090" AtlasSize="2048 2048" OriginalImageSize="259 35"/>
+		<SourceTexture Name="startmenu2_IAD.dds" OffsetAndScale="0.783691 0.352051 0.100586 0.018066" OffsetAndScale_V2="0.783691 0.352051 0.100586 0.018066" AtlasSize="2048 2048" OriginalImageSize="206 37"/>
+		<SourceTexture Name="startmenu2_IA9.dds" OffsetAndScale="0.353516 0.849121 0.092773 0.016602" OffsetAndScale_V2="0.353516 0.849121 0.092773 0.016602" AtlasSize="2048 2048" OriginalImageSize="190 34"/>
+		<SourceTexture Name="startmenu2_IA7.dds" OffsetAndScale="0.584473 0.761719 0.086914 0.016602" OffsetAndScale_V2="0.584473 0.761719 0.086914 0.016602" AtlasSize="2048 2048" OriginalImageSize="178 34"/>
+		<SourceTexture Name="startmenu2_IAF.dds" OffsetAndScale="0.881836 0.624512 0.084961 0.016602" OffsetAndScale_V2="0.881836 0.624512 0.084961 0.016602" AtlasSize="2048 2048" OriginalImageSize="174 34"/>
+	</AtlasTexture>
+	<AtlasTexture Name="atl_startmenu2_dxt5_01.dds">
+		<SourceTexture Name="startmenu2_IFA.dds" OffsetAndScale="0.000488 0.000488 0.755859 0.424805" OffsetAndScale_V2="0.000488 0.000488 0.755859 0.424805" AtlasSize="2048 2048" OriginalImageSize="1548 870"/>
+		<SourceTexture Name="startmenu2_IDA.dds" OffsetAndScale="0.000488 0.426270 0.560547 0.328125" OffsetAndScale_V2="0.000488 0.426270 0.560547 0.328125" AtlasSize="2048 2048" OriginalImageSize="1148 672"/>
+		<SourceTexture Name="startmenu2_ID4.dds" OffsetAndScale="0.562012 0.426270 0.436523 0.191895" OffsetAndScale_V2="0.562012 0.426270 0.436523 0.191895" AtlasSize="2048 2048" OriginalImageSize="894 393"/>
+		<SourceTexture Name="startmenu2_IDE.dds" OffsetAndScale="0.757324 0.000488 0.217773 0.348145" OffsetAndScale_V2="0.757324 0.000488 0.217773 0.348145" AtlasSize="2048 2048" OriginalImageSize="446 713"/>
+		<SourceTexture Name="startmenu2_IF4.dds" OffsetAndScale="0.562012 0.619141 0.189453 0.368652" OffsetAndScale_V2="0.562012 0.619141 0.189453 0.368652" AtlasSize="2048 2048" OriginalImageSize="388 755"/>
+	</AtlasTexture>
+	<AtlasTexture Name="atl_startmenu2_dxt5_02.dds">
+		<SourceTexture Name="startmenu2_ID1.dds" OffsetAndScale="0.000488 0.000488 0.555176 0.258301" OffsetAndScale_V2="0.000488 0.000488 0.555176 0.258301" AtlasSize="2048 2048" OriginalImageSize="1137 529"/>
+		<SourceTexture Name="startmenu2_IDF.dds" OffsetAndScale="0.000488 0.259766 0.423340 0.585938" OffsetAndScale_V2="0.000488 0.259766 0.423340 0.585938" AtlasSize="2048 2048" OriginalImageSize="867 1200"/>
+	</AtlasTexture>
+</AtlasData>

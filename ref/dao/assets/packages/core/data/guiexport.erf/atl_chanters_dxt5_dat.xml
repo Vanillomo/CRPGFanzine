@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<AtlasData>
+	<AtlasTexture Name="atl_Chanters_dxt5_00.dds">
+		<SourceTexture Name="Chanters_IBD.dds" OffsetAndScale="0.000977 0.000977 0.861328 0.649414" OffsetAndScale_V2="0.000977 0.000977 0.861328 0.649414" AtlasSize="1024 1024" OriginalImageSize="882 665"/>
+		<SourceTexture Name="Chanters_I21.dds" OffsetAndScale="0.000977 0.652344 0.345703 0.087891" OffsetAndScale_V2="0.000977 0.652344 0.345703 0.087891" AtlasSize="1024 1024" OriginalImageSize="354 90"/>
+		<SourceTexture Name="Chanters_I23.dds" OffsetAndScale="0.000977 0.742188 0.345703 0.087891" OffsetAndScale_V2="0.000977 0.742188 0.345703 0.087891" AtlasSize="1024 1024" OriginalImageSize="354 90"/>
+		<SourceTexture Name="Chanters_I25.dds" OffsetAndScale="0.348633 0.652344 0.345703 0.087891" OffsetAndScale_V2="0.348633 0.652344 0.345703 0.087891" AtlasSize="1024 1024" OriginalImageSize="354 90"/>
+		<SourceTexture Name="Chanters_I27.dds" OffsetAndScale="0.000977 0.832031 0.345703 0.087891" OffsetAndScale_V2="0.000977 0.832031 0.345703 0.087891" AtlasSize="1024 1024" OriginalImageSize="354 90"/>
+		<SourceTexture Name="Chanters_I29.dds" OffsetAndScale="0.348633 0.742188 0.345703 0.087891" OffsetAndScale_V2="0.348633 0.742188 0.345703 0.087891" AtlasSize="1024 1024" OriginalImageSize="354 90"/>
+		<SourceTexture Name="Chanters_I2C.dds" OffsetAndScale="0.348633 0.832031 0.345703 0.087891" OffsetAndScale_V2="0.348633 0.832031 0.345703 0.087891" AtlasSize="1024 1024" OriginalImageSize="354 90"/>
+		<SourceTexture Name="Chanters_I91.dds" OffsetAndScale="0.000977 0.921875 0.333008 0.010742" OffsetAndScale_V2="0.000977 0.921875 0.333008 0.010742" AtlasSize="1024 1024" OriginalImageSize="341 11"/>
+		<SourceTexture Name="Chanters_I30.dds" OffsetAndScale="0.864258 0.000977 0.090820 0.086914" OffsetAndScale_V2="0.864258 0.000977 0.090820 0.086914" AtlasSize="1024 1024" OriginalImageSize="93 89"/>
+		<SourceTexture Name="Chanters_I33.dds" OffsetAndScale="0.696289 0.652344 0.090820 0.086914" OffsetAndScale_V2="0.696289 0.652344 0.090820 0.086914" AtlasSize="1024 1024" OriginalImageSize="93 89"/>
+		<SourceTexture Name="Chanters_I36.dds" OffsetAndScale="0.696289 0.742188 0.090820 0.086914" OffsetAndScale_V2="0.696289 0.742188 0.090820 0.086914" AtlasSize="1024 1024" OriginalImageSize="93 89"/>
+		<SourceTexture Name="Chanters_I39.dds" OffsetAndScale="0.696289 0.832031 0.090820 0.086914" OffsetAndScale_V2="0.696289 0.832031 0.090820 0.086914" AtlasSize="1024 1024" OriginalImageSize="93 89"/>
+		<SourceTexture Name="Chanters_I3C.dds" OffsetAndScale="0.864258 0.089844 0.090820 0.086914" OffsetAndScale_V2="0.864258 0.089844 0.090820 0.086914" AtlasSize="1024 1024" OriginalImageSize="93 89"/>
+		<SourceTexture Name="Chanters_I3F.dds" OffsetAndScale="0.789063 0.652344 0.090820 0.086914" OffsetAndScale_V2="0.789063 0.652344 0.090820 0.086914" AtlasSize="1024 1024" OriginalImageSize="93 89"/>
+		<SourceTexture Name="Chanters_I42.dds" OffsetAndScale="0.789063 0.742188 0.090820 0.086914" OffsetAndScale_V2="0.789063 0.742188 0.090820 0.086914" AtlasSize="1024 1024" OriginalImageSize="93 89"/>
+		<SourceTexture Name="Chanters_I4B.dds" OffsetAndScale="0.789063 0.832031 0.090820 0.086914" OffsetAndScale_V2="0.789063 0.832031 0.090820 0.086914" AtlasSize="1024 1024" OriginalImageSize="93 89"/>
+		<SourceTexture Name="Chanters_I57.dds" OffsetAndScale="0.864258 0.178711 0.090820 0.086914" OffsetAndScale_V2="0.864258 0.178711 0.090820 0.086914" AtlasSize="1024 1024" OriginalImageSize="93 89"/>
+		<SourceTexture Name="Chanters_I51.dds" OffsetAndScale="0.881836 0.652344 0.079102 0.083008" OffsetAndScale_V2="0.881836 0.652344 0.079102 0.083008" AtlasSize="1024 1024" OriginalImageSize="81 85"/>
+		<SourceTexture Name="Chanters_I54.dds" OffsetAndScale="0.881836 0.742188 0.071289 0.076172" OffsetAndScale_V2="0.881836 0.742188 0.071289 0.076172" AtlasSize="1024 1024" OriginalImageSize="73 78"/>
+		<SourceTexture Name="Chanters_I45.dds" OffsetAndScale="0.000977 0.934570 0.060547 0.060547" OffsetAndScale_V2="0.000977 0.934570 0.060547 0.060547" AtlasSize="1024 1024" OriginalImageSize="62 62"/>
+		<SourceTexture Name="Chanters_I48.dds" OffsetAndScale="0.881836 0.832031 0.046875 0.056641" OffsetAndScale_V2="0.881836 0.832031 0.046875 0.056641" AtlasSize="1024 1024" OriginalImageSize="48 58"/>
+		<SourceTexture Name="Chanters_I4E.dds" OffsetAndScale="0.957031 0.000977 0.031250 0.084961" OffsetAndScale_V2="0.957031 0.000977 0.031250 0.084961" AtlasSize="1024 1024" OriginalImageSize="32 87"/>
+		<SourceTexture Name="Chanters_I9C.dds" OffsetAndScale="0.864258 0.267578 0.030273 0.025391" OffsetAndScale_V2="0.864258 0.267578 0.030273 0.025391" AtlasSize="1024 1024" OriginalImageSize="31 26"/>
+		<SourceTexture Name="Chanters_I9F.dds" OffsetAndScale="0.962891 0.652344 0.030273 0.025391" OffsetAndScale_V2="0.962891 0.652344 0.030273 0.025391" AtlasSize="1024 1024" OriginalImageSize="31 26"/>
+		<SourceTexture Name="Chanters_IA1.dds" OffsetAndScale="0.955078 0.742188 0.030273 0.025391" OffsetAndScale_V2="0.955078 0.742188 0.030273 0.025391" AtlasSize="1024 1024" OriginalImageSize="31 26"/>
+	</AtlasTexture>
+</AtlasData>

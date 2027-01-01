@@ -110,7 +110,13 @@ function registerJournal({id,appId,entries,stories,heading,artCount,spread,lastP
       get('footer').textContent = author+'　 /　 第 '+(page+1)+'–'+(entries[i+1]?.[2] || lastPage+1)+' 页'
       for(const paragraph of stories[i-artCount]){
         const p = document.createElement('p')
-        p.textContent = paragraph
+        if(Array.isArray(paragraph)){
+          // The source PDF strokes a second copy of the emphasized text.
+          const [before,emphasis,after]=paragraph
+          const strong=document.createElement('strong')
+          strong.textContent=emphasis
+          p.append(before,strong,after)
+        }else p.textContent=paragraph
         content.append(p)
       }
     }

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<AtlasData>
+	<AtlasTexture Name="atl_load_town_dxt5_00.dds">
+		<SourceTexture Name="load_town_I51.dds" OffsetAndScale="0.000488 0.000488 0.625000 0.375000" OffsetAndScale_V2="0.000488 0.000488 0.625000 0.375000" AtlasSize="2048 2048" OriginalImageSize="1280 768"/>
+		<SourceTexture Name="load_town_I38.dds" OffsetAndScale="0.000488 0.376465 0.426758 0.127930" OffsetAndScale_V2="0.000488 0.376465 0.426758 0.127930" AtlasSize="2048 2048" OriginalImageSize="874 262"/>
+		<SourceTexture Name="load_town_I26.dds" OffsetAndScale="0.626465 0.000488 0.350098 0.179688" OffsetAndScale_V2="0.626465 0.000488 0.350098 0.179688" AtlasSize="2048 2048" OriginalImageSize="717 368"/>
+		<SourceTexture Name="load_town_I23.dds" OffsetAndScale="0.000488 0.505371 0.285156 0.115723" OffsetAndScale_V2="0.000488 0.505371 0.285156 0.115723" AtlasSize="2048 2048" OriginalImageSize="584 237"/>
+		<SourceTexture Name="load_town_I29.dds" OffsetAndScale="0.000488 0.622070 0.208984 0.255859" OffsetAndScale_V2="0.000488 0.622070 0.208984 0.255859" AtlasSize="2048 2048" OriginalImageSize="428 524"/>
+		<SourceTexture Name="load_town_I3E.dds" OffsetAndScale="0.428223 0.376465 0.207031 0.123535" OffsetAndScale_V2="0.428223 0.376465 0.207031 0.123535" AtlasSize="2048 2048" OriginalImageSize="424 253"/>
+		<SourceTexture Name="load_town_I41.dds" OffsetAndScale="0.626465 0.181152 0.185059 0.173340" OffsetAndScale_V2="0.626465 0.181152 0.185059 0.173340" AtlasSize="2048 2048" OriginalImageSize="379 355"/>
+		<SourceTexture Name="load_town_I57.dds" OffsetAndScale="0.210449 0.622070 0.155762 0.155762" OffsetAndScale_V2="0.210449 0.622070 0.155762 0.155762" AtlasSize="2048 2048" OriginalImageSize="319 319"/>
+		<SourceTexture Name="load_town_I5A.dds" OffsetAndScale="0.812500 0.181152 0.155762 0.155762" OffsetAndScale_V2="0.812500 0.181152 0.155762 0.155762" AtlasSize="2048 2048" OriginalImageSize="319 319"/>
+		<SourceTexture Name="load_town_I3B.dds" OffsetAndScale="0.286621 0.505371 0.125977 0.115234" OffsetAndScale_V2="0.286621 0.505371 0.125977 0.115234" AtlasSize="2048 2048" OriginalImageSize="258 236"/>
+		<SourceTexture Name="load_town_I44.dds" OffsetAndScale="0.000488 0.878906 0.117676 0.103027" OffsetAndScale_V2="0.000488 0.878906 0.117676 0.103027" AtlasSize="2048 2048" OriginalImageSize="241 211"/>
+		<SourceTexture Name="load_town_I2C.dds" OffsetAndScale="0.636230 0.376465 0.098633 0.114746" OffsetAndScale_V2="0.636230 0.376465 0.098633 0.114746" AtlasSize="2048 2048" OriginalImageSize="202 235"/>
+		<SourceTexture Name="load_town_I32.dds" OffsetAndScale="0.367188 0.622070 0.098633 0.274414" OffsetAndScale_V2="0.367188 0.622070 0.098633 0.274414" AtlasSize="2048 2048" OriginalImageSize="202 562"/>
+		<SourceTexture Name="load_town_I35.dds" OffsetAndScale="0.210449 0.778809 0.088867 0.102051" OffsetAndScale_V2="0.210449 0.778809 0.088867 0.102051" AtlasSize="2048 2048" OriginalImageSize="182 209"/>
+		<SourceTexture Name="load_town_I2F.dds" OffsetAndScale="0.413574 0.505371 0.072754 0.106934" OffsetAndScale_V2="0.413574 0.505371 0.072754 0.106934" AtlasSize="2048 2048" OriginalImageSize="149 219"/>
+		<SourceTexture Name="load_town_I47.dds" OffsetAndScale="0.119141 0.878906 0.058594 0.062500" OffsetAndScale_V2="0.119141 0.878906 0.058594 0.062500" AtlasSize="2048 2048" OriginalImageSize="120 128"/>
+	</AtlasTexture>
+</AtlasData>

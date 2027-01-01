@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<AtlasData>
+	<AtlasTexture Name="atl_CharGen_dxt1_00.dds">
+		<SourceTexture Name="dxt1_chargen_temp_back.dds" OffsetAndScale="0.000488 0.000488 0.927734 0.585938" OffsetAndScale_V2="0.000488 0.000488 0.927734 0.585938" AtlasSize="2048 2048" OriginalImageSize="1900 1200"/>
+	</AtlasTexture>
+</AtlasData>

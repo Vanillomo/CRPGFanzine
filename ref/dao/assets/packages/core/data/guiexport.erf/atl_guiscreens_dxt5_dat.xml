@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<AtlasData>
+	<AtlasTexture Name="atl_GUIScreens_dxt5_00.dds">
+		<SourceTexture Name="GUIScreenshots_I75.dds" OffsetAndScale="0.001953 0.015625 0.501953 0.718750" OffsetAndScale_V2="0.001953 0.015625 0.501953 0.718750" AtlasSize="512 64" OriginalImageSize="257 46"/>
+		<SourceTexture Name="GUIScreenshots_I13.dds" OffsetAndScale="0.507813 0.015625 0.058594 0.687500" OffsetAndScale_V2="0.507813 0.015625 0.058594 0.687500" AtlasSize="512 64" OriginalImageSize="30 44"/>
+		<SourceTexture Name="GUIScreenshots_I17.dds" OffsetAndScale="0.570313 0.015625 0.058594 0.687500" OffsetAndScale_V2="0.570313 0.015625 0.058594 0.687500" AtlasSize="512 64" OriginalImageSize="30 44"/>
+		<SourceTexture Name="GUIScreenshots_I4.dds" OffsetAndScale="0.632813 0.015625 0.058594 0.468750" OffsetAndScale_V2="0.632813 0.015625 0.058594 0.468750" AtlasSize="512 64" OriginalImageSize="30 30"/>
+		<SourceTexture Name="GUIScreenshots_I94.dds" OffsetAndScale="0.695313 0.015625 0.052734 0.578125" OffsetAndScale_V2="0.695313 0.015625 0.052734 0.578125" AtlasSize="512 64" OriginalImageSize="27 37"/>
+		<SourceTexture Name="GUIScreenshots_I9C.dds" OffsetAndScale="0.751953 0.015625 0.052734 0.578125" OffsetAndScale_V2="0.751953 0.015625 0.052734 0.578125" AtlasSize="512 64" OriginalImageSize="27 37"/>
+		<SourceTexture Name="GUIScreenshots_I9.dds" OffsetAndScale="0.808594 0.015625 0.041016 0.890625" OffsetAndScale_V2="0.808594 0.015625 0.041016 0.890625" AtlasSize="512 64" OriginalImageSize="21 57"/>
+		<SourceTexture Name="GUIScreenshots_IA1.dds" OffsetAndScale="0.632813 0.515625 0.041016 0.453125" OffsetAndScale_V2="0.632813 0.515625 0.041016 0.453125" AtlasSize="512 64" OriginalImageSize="21 29"/>
+		<SourceTexture Name="GUIScreenshots_ID.dds" OffsetAndScale="0.853516 0.015625 0.041016 0.890625" OffsetAndScale_V2="0.853516 0.015625 0.041016 0.890625" AtlasSize="512 64" OriginalImageSize="21 57"/>
+		<SourceTexture Name="GUIScreenshots_IA6.dds" OffsetAndScale="0.001953 0.765625 0.021484 0.187500" OffsetAndScale_V2="0.001953 0.765625 0.021484 0.187500" AtlasSize="512 64" OriginalImageSize="11 12"/>
+	</AtlasTexture>
+</AtlasData>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<AtlasData>
+	<AtlasTexture Name="atl_ItemUpgrad_dxt5_00.dds">
+		<SourceTexture Name="ItemUpgrade_I15D.dds" OffsetAndScale="0.000488 0.000488 0.500000 0.375000" OffsetAndScale_V2="0.000488 0.000488 0.500000 0.375000" AtlasSize="2048 2048" OriginalImageSize="1024 768"/>
+		<SourceTexture Name="ItemUpgrade_I161.dds" OffsetAndScale="0.000488 0.376465 0.500000 0.375000" OffsetAndScale_V2="0.000488 0.376465 0.500000 0.375000" AtlasSize="2048 2048" OriginalImageSize="1024 768"/>
+		<SourceTexture Name="ItemUpgrade_I8D.dds" OffsetAndScale="0.501465 0.000488 0.200684 0.115234" OffsetAndScale_V2="0.501465 0.000488 0.200684 0.115234" AtlasSize="2048 2048" OriginalImageSize="411 236"/>
+		<SourceTexture Name="ItemUpgrade_I98.dds" OffsetAndScale="0.501465 0.376465 0.199707 0.017090" OffsetAndScale_V2="0.501465 0.376465 0.199707 0.017090" AtlasSize="2048 2048" OriginalImageSize="409 35"/>
+		<SourceTexture Name="ItemUpgrade_I2C.dds" OffsetAndScale="0.000488 0.752441 0.189453 0.029297" OffsetAndScale_V2="0.000488 0.752441 0.189453 0.029297" AtlasSize="2048 2048" OriginalImageSize="388 60"/>
+		<SourceTexture Name="ItemUpgrade_I17C.dds" OffsetAndScale="0.501465 0.116699 0.185547 0.185547" OffsetAndScale_V2="0.501465 0.116699 0.185547 0.185547" AtlasSize="2048 2048" OriginalImageSize="380 380"/>
+		<SourceTexture Name="ItemUpgrade_I40.dds" OffsetAndScale="0.703125 0.000488 0.167480 0.003906" OffsetAndScale_V2="0.703125 0.000488 0.167480 0.003906" AtlasSize="2048 2048" OriginalImageSize="343 8"/>
+		<SourceTexture Name="ItemUpgrade_I164.dds" OffsetAndScale="0.501465 0.394531 0.073242 0.075195" OffsetAndScale_V2="0.501465 0.394531 0.073242 0.075195" AtlasSize="2048 2048" OriginalImageSize="150 154"/>
+		<SourceTexture Name="ItemUpgrade_I167.dds" OffsetAndScale="0.000488 0.782715 0.073242 0.075195" OffsetAndScale_V2="0.000488 0.782715 0.073242 0.075195" AtlasSize="2048 2048" OriginalImageSize="150 154"/>
+		<SourceTexture Name="ItemUpgrade_I16A.dds" OffsetAndScale="0.687988 0.116699 0.073242 0.075195" OffsetAndScale_V2="0.687988 0.116699 0.073242 0.075195" AtlasSize="2048 2048" OriginalImageSize="150 154"/>
+		<SourceTexture Name="ItemUpgrade_I16D.dds" OffsetAndScale="0.703125 0.005371 0.073242 0.075195" OffsetAndScale_V2="0.703125 0.005371 0.073242 0.075195" AtlasSize="2048 2048" OriginalImageSize="150 154"/>
+		<SourceTexture Name="ItemUpgrade_I176.dds" OffsetAndScale="0.190918 0.752441 0.069336 0.018555" OffsetAndScale_V2="0.190918 0.752441 0.069336 0.018555" AtlasSize="2048 2048" OriginalImageSize="142 38"/>
+		<SourceTexture Name="ItemUpgrade_I179.dds" OffsetAndScale="0.501465 0.303223 0.069336 0.018555" OffsetAndScale_V2="0.501465 0.303223 0.069336 0.018555" AtlasSize="2048 2048" OriginalImageSize="142 38"/>
+		<SourceTexture Name="ItemUpgrade_I170.dds" OffsetAndScale="0.501465 0.470703 0.067871 0.067383" OffsetAndScale_V2="0.501465 0.470703 0.067871 0.067383" AtlasSize="2048 2048" OriginalImageSize="139 138"/>
+		<SourceTexture Name="ItemUpgrade_I173.dds" OffsetAndScale="0.575684 0.394531 0.067871 0.067383" OffsetAndScale_V2="0.575684 0.394531 0.067871 0.067383" AtlasSize="2048 2048" OriginalImageSize="139 138"/>
+		<SourceTexture Name="ItemUpgrade_I182.dds" OffsetAndScale="0.074707 0.782715 0.048340 0.048340" OffsetAndScale_V2="0.074707 0.782715 0.048340 0.048340" AtlasSize="2048 2048" OriginalImageSize="99 99"/>
+		<SourceTexture Name="ItemUpgrade_I9E.dds" OffsetAndScale="0.000488 0.858887 0.048340 0.048340" OffsetAndScale_V2="0.000488 0.858887 0.048340 0.048340" AtlasSize="2048 2048" OriginalImageSize="99 99"/>
+		<SourceTexture Name="ItemUpgrade_IA1.dds" OffsetAndScale="0.762207 0.116699 0.039551 0.034180" OffsetAndScale_V2="0.762207 0.116699 0.039551 0.034180" AtlasSize="2048 2048" OriginalImageSize="81 70"/>
+		<SourceTexture Name="ItemUpgrade_IA4.dds" OffsetAndScale="0.687988 0.192871 0.039551 0.034180" OffsetAndScale_V2="0.687988 0.192871 0.039551 0.034180" AtlasSize="2048 2048" OriginalImageSize="81 70"/>
+		<SourceTexture Name="ItemUpgrade_I102.dds" OffsetAndScale="0.777344 0.005371 0.021484 0.019043" OffsetAndScale_V2="0.777344 0.005371 0.021484 0.019043" AtlasSize="2048 2048" OriginalImageSize="44 39"/>
+		<SourceTexture Name="ItemUpgrade_I106.dds" OffsetAndScale="0.703125 0.081543 0.021484 0.019043" OffsetAndScale_V2="0.703125 0.081543 0.021484 0.019043" AtlasSize="2048 2048" OriginalImageSize="44 39"/>
+		<SourceTexture Name="ItemUpgrade_IAA.dds" OffsetAndScale="0.261230 0.752441 0.020020 0.020020" OffsetAndScale_V2="0.261230 0.752441 0.020020 0.020020" AtlasSize="2048 2048" OriginalImageSize="41 41"/>
+		<SourceTexture Name="ItemUpgrade_IAD.dds" OffsetAndScale="0.501465 0.322754 0.020020 0.020020" OffsetAndScale_V2="0.501465 0.322754 0.020020 0.020020" AtlasSize="2048 2048" OriginalImageSize="41 41"/>
+		<SourceTexture Name="ItemUpgrade_IB0.dds" OffsetAndScale="0.501465 0.539063 0.020020 0.020020" OffsetAndScale_V2="0.501465 0.539063 0.020020 0.020020" AtlasSize="2048 2048" OriginalImageSize="41 41"/>
+		<SourceTexture Name="ItemUpgrade_IB3.dds" OffsetAndScale="0.570313 0.470703 0.020020 0.020020" OffsetAndScale_V2="0.570313 0.470703 0.020020 0.020020" AtlasSize="2048 2048" OriginalImageSize="41 41"/>
+		<SourceTexture Name="ItemUpgrade_I1F.dds" OffsetAndScale="0.702148 0.376465 0.016602 0.016602" OffsetAndScale_V2="0.702148 0.376465 0.016602 0.016602" AtlasSize="2048 2048" OriginalImageSize="34 34"/>
+		<SourceTexture Name="ItemUpgrade_I22.dds" OffsetAndScale="0.571777 0.303223 0.016602 0.016602" OffsetAndScale_V2="0.571777 0.303223 0.016602 0.016602" AtlasSize="2048 2048" OriginalImageSize="34 34"/>
+		<SourceTexture Name="ItemUpgrade_I24.dds" OffsetAndScale="0.644531 0.394531 0.016602 0.016602" OffsetAndScale_V2="0.644531 0.394531 0.016602 0.016602" AtlasSize="2048 2048" OriginalImageSize="34 34"/>
+	</AtlasTexture>
+</AtlasData>

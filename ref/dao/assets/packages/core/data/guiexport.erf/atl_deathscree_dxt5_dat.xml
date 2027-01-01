@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<AtlasData>
+	<AtlasTexture Name="atl_DeathScree_dxt5_00.dds">
+		<SourceTexture Name="DeathScreen_I4D.dds" OffsetAndScale="0.000977 0.000977 0.636719 0.750000" OffsetAndScale_V2="0.000977 0.000977 0.636719 0.750000" AtlasSize="1024 1024" OriginalImageSize="652 768"/>
+		<SourceTexture Name="DeathScreen_I29.dds" OffsetAndScale="0.000977 0.752930 0.467773 0.051758" OffsetAndScale_V2="0.000977 0.752930 0.467773 0.051758" AtlasSize="1024 1024" OriginalImageSize="479 53"/>
+		<SourceTexture Name="DeathScreen_I2B.dds" OffsetAndScale="0.000977 0.806641 0.467773 0.051758" OffsetAndScale_V2="0.000977 0.806641 0.467773 0.051758" AtlasSize="1024 1024" OriginalImageSize="479 53"/>
+	</AtlasTexture>
+</AtlasData>

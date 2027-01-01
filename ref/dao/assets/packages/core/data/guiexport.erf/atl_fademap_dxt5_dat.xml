@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<AtlasData>
+	<AtlasTexture Name="atl_FadeMap_dxt5_00.dds">
+		<SourceTexture Name="FadeMap_I7A.dds" OffsetAndScale="0.000488 0.000488 0.625000 0.375000" OffsetAndScale_V2="0.000488 0.000488 0.625000 0.375000" AtlasSize="2048 2048" OriginalImageSize="1280 768"/>
+		<SourceTexture Name="FadeMap_ICE.dds" OffsetAndScale="0.000488 0.376465 0.439453 0.439453" OffsetAndScale_V2="0.000488 0.376465 0.439453 0.439453" AtlasSize="2048 2048" OriginalImageSize="900 900"/>
+		<SourceTexture Name="FadeMap_I93.dds" OffsetAndScale="0.440918 0.376465 0.395996 0.395996" OffsetAndScale_V2="0.440918 0.376465 0.395996 0.395996" AtlasSize="2048 2048" OriginalImageSize="811 811"/>
+		<SourceTexture Name="FadeMap_IA8.dds" OffsetAndScale="0.626465 0.000488 0.336914 0.312988" OffsetAndScale_V2="0.626465 0.000488 0.336914 0.312988" AtlasSize="2048 2048" OriginalImageSize="690 641"/>
+		<SourceTexture Name="FadeMap_IAB.dds" OffsetAndScale="0.000488 0.816895 0.329102 0.148438" OffsetAndScale_V2="0.000488 0.816895 0.329102 0.148438" AtlasSize="2048 2048" OriginalImageSize="674 304"/>
+		<SourceTexture Name="FadeMap_IB1.dds" OffsetAndScale="0.440918 0.773438 0.204590 0.224609" OffsetAndScale_V2="0.440918 0.773438 0.204590 0.224609" AtlasSize="2048 2048" OriginalImageSize="419 460"/>
+		<SourceTexture Name="FadeMap_IBD.dds" OffsetAndScale="0.837891 0.376465 0.145996 0.110840" OffsetAndScale_V2="0.837891 0.376465 0.145996 0.110840" AtlasSize="2048 2048" OriginalImageSize="299 227"/>
+		<SourceTexture Name="FadeMap_IB4.dds" OffsetAndScale="0.626465 0.314453 0.142578 0.051758" OffsetAndScale_V2="0.626465 0.314453 0.142578 0.051758" AtlasSize="2048 2048" OriginalImageSize="292 106"/>
+		<SourceTexture Name="FadeMap_IAE.dds" OffsetAndScale="0.646484 0.773438 0.139648 0.102539" OffsetAndScale_V2="0.646484 0.773438 0.139648 0.102539" AtlasSize="2048 2048" OriginalImageSize="286 210"/>
+		<SourceTexture Name="FadeMap_IC0.dds" OffsetAndScale="0.330566 0.816895 0.099121 0.051758" OffsetAndScale_V2="0.330566 0.816895 0.099121 0.051758" AtlasSize="2048 2048" OriginalImageSize="203 106"/>
+		<SourceTexture Name="FadeMap_IB7.dds" OffsetAndScale="0.837891 0.488281 0.073242 0.113770" OffsetAndScale_V2="0.837891 0.488281 0.073242 0.113770" AtlasSize="2048 2048" OriginalImageSize="150 233"/>
+		<SourceTexture Name="FadeMap_I61.dds" OffsetAndScale="0.770020 0.314453 0.061035 0.061035" OffsetAndScale_V2="0.770020 0.314453 0.061035 0.061035" AtlasSize="2048 2048" OriginalImageSize="125 125"/>
+		<SourceTexture Name="FadeMap_I53.dds" OffsetAndScale="0.787109 0.773438 0.053223 0.053223" OffsetAndScale_V2="0.787109 0.773438 0.053223 0.053223" AtlasSize="2048 2048" OriginalImageSize="109 109"/>
+		<SourceTexture Name="FadeMap_I5A.dds" OffsetAndScale="0.646484 0.876953 0.053223 0.053223" OffsetAndScale_V2="0.646484 0.876953 0.053223 0.053223" AtlasSize="2048 2048" OriginalImageSize="109 109"/>
+		<SourceTexture Name="FadeMap_I30.dds" OffsetAndScale="0.330566 0.869629 0.044434 0.044922" OffsetAndScale_V2="0.330566 0.869629 0.044434 0.044922" AtlasSize="2048 2048" OriginalImageSize="91 92"/>
+		<SourceTexture Name="FadeMap_I33.dds" OffsetAndScale="0.837891 0.603027 0.044434 0.044922" OffsetAndScale_V2="0.837891 0.603027 0.044434 0.044922" AtlasSize="2048 2048" OriginalImageSize="91 92"/>
+		<SourceTexture Name="FadeMap_I36.dds" OffsetAndScale="0.912109 0.488281 0.044434 0.044922" OffsetAndScale_V2="0.912109 0.488281 0.044434 0.044922" AtlasSize="2048 2048" OriginalImageSize="91 92"/>
+		<SourceTexture Name="FadeMap_I39.dds" OffsetAndScale="0.832031 0.314453 0.044434 0.044922" OffsetAndScale_V2="0.832031 0.314453 0.044434 0.044922" AtlasSize="2048 2048" OriginalImageSize="91 92"/>
+		<SourceTexture Name="FadeMap_I3C.dds" OffsetAndScale="0.787109 0.827637 0.044434 0.044922" OffsetAndScale_V2="0.787109 0.827637 0.044434 0.044922" AtlasSize="2048 2048" OriginalImageSize="91 92"/>
+		<SourceTexture Name="FadeMap_I3F.dds" OffsetAndScale="0.841309 0.773438 0.044434 0.044922" OffsetAndScale_V2="0.841309 0.773438 0.044434 0.044922" AtlasSize="2048 2048" OriginalImageSize="91 92"/>
+		<SourceTexture Name="FadeMap_I42.dds" OffsetAndScale="0.700684 0.876953 0.044434 0.044922" OffsetAndScale_V2="0.700684 0.876953 0.044434 0.044922" AtlasSize="2048 2048" OriginalImageSize="91 92"/>
+		<SourceTexture Name="FadeMap_I45.dds" OffsetAndScale="0.646484 0.931152 0.044434 0.044922" OffsetAndScale_V2="0.646484 0.931152 0.044434 0.044922" AtlasSize="2048 2048" OriginalImageSize="91 92"/>
+		<SourceTexture Name="FadeMap_I48.dds" OffsetAndScale="0.330566 0.915527 0.044434 0.044922" OffsetAndScale_V2="0.330566 0.915527 0.044434 0.044922" AtlasSize="2048 2048" OriginalImageSize="91 92"/>
+		<SourceTexture Name="FadeMap_I4B.dds" OffsetAndScale="0.375977 0.869629 0.044434 0.044922" OffsetAndScale_V2="0.375977 0.869629 0.044434 0.044922" AtlasSize="2048 2048" OriginalImageSize="91 92"/>
+		<SourceTexture Name="FadeMap_I6E.dds" OffsetAndScale="0.832520 0.827637 0.037109 0.130371" OffsetAndScale_V2="0.832520 0.827637 0.037109 0.130371" AtlasSize="2048 2048" OriginalImageSize="76 267"/>
+		<SourceTexture Name="FadeMap_I72.dds" OffsetAndScale="0.870605 0.827637 0.037109 0.130371" OffsetAndScale_V2="0.870605 0.827637 0.037109 0.130371" AtlasSize="2048 2048" OriginalImageSize="76 267"/>
+	</AtlasTexture>
+	<AtlasTexture Name="atl_FadeMap_dxt5_01.dds">
+		<SourceTexture Name="FadeMap_I9C.dds" OffsetAndScale="0.000488 0.000488 0.395996 0.395996" OffsetAndScale_V2="0.000488 0.000488 0.395996 0.395996" AtlasSize="2048 2048" OriginalImageSize="811 811"/>
+		<SourceTexture Name="FadeMap_IA0.dds" OffsetAndScale="0.397461 0.000488 0.395996 0.395996" OffsetAndScale_V2="0.397461 0.000488 0.395996 0.395996" AtlasSize="2048 2048" OriginalImageSize="811 811"/>
+		<SourceTexture Name="FadeMap_IA5.dds" OffsetAndScale="0.000488 0.397461 0.302246 0.254883" OffsetAndScale_V2="0.000488 0.397461 0.302246 0.254883" AtlasSize="2048 2048" OriginalImageSize="619 522"/>
+		<SourceTexture Name="FadeMap_IBA.dds" OffsetAndScale="0.397461 0.397461 0.281250 0.250977" OffsetAndScale_V2="0.397461 0.397461 0.281250 0.250977" AtlasSize="2048 2048" OriginalImageSize="576 514"/>
+	</AtlasTexture>
+</AtlasData>

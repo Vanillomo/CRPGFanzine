@@ -1,0 +1,54 @@
+/* Dragon Age: Origins PC journal. Positions use the 1024 by 768 book. */
+#dao,#dao dialog{margin:auto;border:none;padding:0;overflow:hidden;width:100vw;height:100dvh;background:transparent;color:#3d2b1b;font-family:Georgia,"SimSun",serif}
+#dao::backdrop,#dao dialog::backdrop{background:transparent}
+body:has(#dao[open]) main{visibility:hidden}
+#dao article{position:absolute;inset:0;margin:auto;width:min(100vw,133.333dvh);height:min(75vw,100dvh);container-type:size;
+ background:url(dao-art/book.png) center/100% 100% no-repeat;isolation:isolate}
+#dao button{position:static;inset:auto;border:0;border-radius:0;padding:0;background:none;color:inherit;font:inherit}
+#dao nav{position:absolute;inset:5% 50.65% auto 4.05%;height:20.45%;display:flex;justify-content:center;align-items:end;gap:.85cqw;padding-bottom:3.08cqw;background:url(dao-art/553.png) top/100% auto no-repeat}
+#dao nav button{display:flex;align-items:center;justify-content:center;gap:.35cqw;color:#ebcd81;font:bold 1.4cqw Georgia,"SimSun",serif;height:3.55cqw}
+#dao nav button:before{content:'';width:3.12cqw;height:3.12cqw;background:center/contain no-repeat}
+#dao nav button[aria-current]:before{background-image:url(dao-art/208.png)}
+#dao nav [data-book]:before{background-image:url(dao-art/461.png)}
+#dao nav [data-library]:before{background-image:url(dao-art/468.png)}
+#dao nav button:hover{color:#ffe79a}
+#dao nav [data-book]:hover:before{background-image:url(dao-art/464.png)}
+#dao nav [data-library]:hover:before{background-image:url(dao-art/474.png)}
+#dao .exit{position:absolute;right:7.7%;top:8.2%;width:2.65%;aspect-ratio:1;background:url(dao-art/528.png) center/contain no-repeat}
+#dao .exit:hover{background-image:url(dao-art/531.png)}
+#dao aside{position:absolute;inset:25.1% 55% 11.1% 8.5%;display:flex;flex-direction:column}
+#dao aside:before,#dao section:before{content:'';position:absolute;pointer-events:none;z-index:-1;mix-blend-mode:multiply}
+#dao aside:before{inset:32% 0 6%;background:url(dao-art/16.png) center/contain no-repeat}
+#dao nav:before{content:'';position:absolute;inset:0 0 auto;height:8.82cqw;pointer-events:none;background:url(dao-art/655.png) 4% 91%/6.2cqw auto no-repeat,url(dao-art/652.png) 96% 91%/5.86cqw auto no-repeat,url(dao-art/5.png) top/100% auto no-repeat}
+#dao h1,#dao .caption{position:absolute;inset:0 8% auto;text-align:center;margin:0}
+#dao h1{top:1.9cqw;font:bold 2.08cqw/3.8cqw Georgia,"SimSun",serif;color:#dfc678}
+#dao .caption{top:5.64cqw;line-height:2.65cqw;font-size:1.53cqw;font-weight:bold;color:#231b10}
+#dao details:not(:last-child):after{content:'';display:block;width:8cqw;height:1.25cqw;margin:0 auto;background:url(dao-art/327.png) center/contain no-repeat;mix-blend-mode:multiply}
+#dao .catalog{min-height:0;flex:1;overflow:auto;scrollbar-width:none;overscroll-behavior:contain}
+#dao summary{display:flex;align-items:center;cursor:pointer;justify-content:center;background:url(dao-art/105.png) center/100% 100% no-repeat;font:bold 1.48cqw Georgia,"SimSun",serif;height:3.85cqw}
+#dao details[open] summary{background-image:url(dao-art/94.png)}
+#dao details button{display:block;width:100%;height:3.04cqw;font:1.38cqw Georgia,"SimSun",serif}
+#dao details button:hover,#dao details button[aria-pressed=true]{background:url(dao-art/131.png) center/100% 100% no-repeat;color:#fff5d6}
+#dao details button[aria-pressed=true]{position:relative}
+#dao details button[aria-pressed=true]:before,#dao details button[aria-pressed=true]:after{content:'';position:absolute;inset:0 auto 0 0;width:3.05cqw;background:url(dao-art/208.png) center/contain no-repeat}
+#dao details button[aria-pressed=true]:after{left:auto;right:0}
+#dao footer{gap:0;height:4.8cqw;position:relative}
+#dao footer:before{content:'';position:absolute;inset:-.6cqw -4.5cqw -2.1cqw -4.5cqw;background:url(dao-art/552.png) center/100% 100% no-repeat;z-index:-1}
+#dao footer button,#dao .artTools button{width:48%;height:100%;background:url(dao-art/161.png) center/100% 100% no-repeat;color:#dac381;font:bold 1.23cqw Georgia,"SimSun",serif}
+#dao footer button:hover,#dao .artTools button:hover{background-image:url(dao-art/165.png);color:#ffe9a2}
+#dao footer button:disabled{opacity:1;color:#937859}
+#dao section{position:absolute;inset:13.6% 8.6% 14.5% 53.5%;display:flex;flex-direction:column}
+#dao section:before{background:url(dao-art/15.png) center bottom/contain no-repeat;inset:0}
+#dao h2{margin:0 0 1.55cqw;font:bold 1.82cqw/3.4cqw Georgia,"SimSun",serif;position:relative;padding-bottom:.9cqw}
+#dao h2:after{content:'';position:absolute;inset:auto 0 0;height:.65cqw;background:url(dao-art/454.png) bottom/100% auto no-repeat;mix-blend-mode:multiply}
+#dao .content{flex:1;min-height:0;overflow:auto;overscroll-behavior:contain;scrollbar-width:none;font:1.56cqw/1.56 Georgia,"SimSun",serif;padding-right:.4cqw}
+#dao p{margin:0 0 .8em;text-indent:2em}
+#dao h3{margin:0 0 .65em;font:bold 1.6cqw/1.5 Georgia,"SimSun",serif}
+#dao .preview{display:flex;width:100%;height:100%;cursor:zoom-in}
+#dao .preview img{object-fit:contain;height:100%;width:100%}
+#dao dialog[open]{display:flex;flex-direction:column;background:url(dao-art/book.png) center/cover no-repeat}
+#dao .artTools{display:flex;flex:none;justify-content:center;gap:.6vw;height:9vh;padding:0}
+#dao .artTools button{font-size:clamp(14px,1.2vw,23px);width:7em;height:2.6em}
+#dao .artArea{min-height:0;overflow:auto;flex:1;display:flex;touch-action:none;cursor:grab;overscroll-behavior:contain}
+#dao .artArea img{margin:auto;max-width:none;flex:none}
+#dao .artArea:active{cursor:grabbing}

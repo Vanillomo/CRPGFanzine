@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<AtlasData>
+	<AtlasTexture Name="atl_ico_ep1_dxt5_00.dds">
+		<SourceTexture Name="ru_charged_6.dds" OffsetAndScale="0.001953 0.003906 0.113281 0.226563" OffsetAndScale_V2="0.001953 0.003906 0.113281 0.226563" AtlasSize="512 256" OriginalImageSize="58 58"/>
+		<SourceTexture Name="ru_charged_7.dds" OffsetAndScale="0.119141 0.003906 0.113281 0.226563" OffsetAndScale_V2="0.119141 0.003906 0.113281 0.226563" AtlasSize="512 256" OriginalImageSize="58 58"/>
+		<SourceTexture Name="ru_coldiron_6.dds" OffsetAndScale="0.001953 0.238281 0.113281 0.226563" OffsetAndScale_V2="0.001953 0.238281 0.113281 0.226563" AtlasSize="512 256" OriginalImageSize="58 58"/>
+		<SourceTexture Name="ru_coldiron_7.dds" OffsetAndScale="0.119141 0.238281 0.113281 0.226563" OffsetAndScale_V2="0.119141 0.238281 0.113281 0.226563" AtlasSize="512 256" OriginalImageSize="58 58"/>
+		<SourceTexture Name="ru_dweomer_6.dds" OffsetAndScale="0.236328 0.003906 0.113281 0.226563" OffsetAndScale_V2="0.236328 0.003906 0.113281 0.226563" AtlasSize="512 256" OriginalImageSize="58 58"/>
+		<SourceTexture Name="ru_dweomer_7.dds" OffsetAndScale="0.236328 0.238281 0.113281 0.226563" OffsetAndScale_V2="0.236328 0.238281 0.113281 0.226563" AtlasSize="512 256" OriginalImageSize="58 58"/>
+		<SourceTexture Name="ru_electricity_6.dds" OffsetAndScale="0.353516 0.003906 0.113281 0.226563" OffsetAndScale_V2="0.353516 0.003906 0.113281 0.226563" AtlasSize="512 256" OriginalImageSize="58 58"/>
+		<SourceTexture Name="ru_electricity_7.dds" OffsetAndScale="0.353516 0.238281 0.113281 0.226563" OffsetAndScale_V2="0.353516 0.238281 0.113281 0.226563" AtlasSize="512 256" OriginalImageSize="58 58"/>
+		<SourceTexture Name="ru_flame_6.dds" OffsetAndScale="0.001953 0.472656 0.113281 0.226563" OffsetAndScale_V2="0.001953 0.472656 0.113281 0.226563" AtlasSize="512 256" OriginalImageSize="58 58"/>
+		<SourceTexture Name="ru_flame_7.dds" OffsetAndScale="0.119141 0.472656 0.113281 0.226563" OffsetAndScale_V2="0.119141 0.472656 0.113281 0.226563" AtlasSize="512 256" OriginalImageSize="58 58"/>
+		<SourceTexture Name="ru_frost_6.dds" OffsetAndScale="0.236328 0.472656 0.113281 0.226563" OffsetAndScale_V2="0.236328 0.472656 0.113281 0.226563" AtlasSize="512 256" OriginalImageSize="58 58"/>
+		<SourceTexture Name="ru_frost_7.dds" OffsetAndScale="0.001953 0.707031 0.113281 0.226563" OffsetAndScale_V2="0.001953 0.707031 0.113281 0.226563" AtlasSize="512 256" OriginalImageSize="58 58"/>
+		<SourceTexture Name="ru_hale_6.dds" OffsetAndScale="0.119141 0.707031 0.113281 0.226563" OffsetAndScale_V2="0.119141 0.707031 0.113281 0.226563" AtlasSize="512 256" OriginalImageSize="58 58"/>
+		<SourceTexture Name="ru_hale_7.dds" OffsetAndScale="0.353516 0.472656 0.113281 0.226563" OffsetAndScale_V2="0.353516 0.472656 0.113281 0.226563" AtlasSize="512 256" OriginalImageSize="58 58"/>
+		<SourceTexture Name="ru_paralyze_6.dds" OffsetAndScale="0.236328 0.707031 0.113281 0.226563" OffsetAndScale_V2="0.236328 0.707031 0.113281 0.226563" AtlasSize="512 256" OriginalImageSize="58 58"/>
+		<SourceTexture Name="ru_paralyze_7.dds" OffsetAndScale="0.353516 0.707031 0.113281 0.226563" OffsetAndScale_V2="0.353516 0.707031 0.113281 0.226563" AtlasSize="512 256" OriginalImageSize="58 58"/>
+		<SourceTexture Name="ru_sand.dds" OffsetAndScale="0.470703 0.003906 0.113281 0.226563" OffsetAndScale_V2="0.470703 0.003906 0.113281 0.226563" AtlasSize="512 256" OriginalImageSize="58 58"/>
+		<SourceTexture Name="ru_silverite_6.dds" OffsetAndScale="0.470703 0.238281 0.113281 0.226563" OffsetAndScale_V2="0.470703 0.238281 0.113281 0.226563" AtlasSize="512 256" OriginalImageSize="58 58"/>
+		<SourceTexture Name="ru_silverite_7.dds" OffsetAndScale="0.470703 0.472656 0.113281 0.226563" OffsetAndScale_V2="0.470703 0.472656 0.113281 0.226563" AtlasSize="512 256" OriginalImageSize="58 58"/>
+		<SourceTexture Name="ru_slow_6.dds" OffsetAndScale="0.470703 0.707031 0.113281 0.226563" OffsetAndScale_V2="0.470703 0.707031 0.113281 0.226563" AtlasSize="512 256" OriginalImageSize="58 58"/>
+		<SourceTexture Name="ru_slow_7.dds" OffsetAndScale="0.587891 0.003906 0.113281 0.226563" OffsetAndScale_V2="0.587891 0.003906 0.113281 0.226563" AtlasSize="512 256" OriginalImageSize="58 58"/>
+		<SourceTexture Name="ru_star.dds" OffsetAndScale="0.587891 0.238281 0.113281 0.226563" OffsetAndScale_V2="0.587891 0.238281 0.113281 0.226563" AtlasSize="512 256" OriginalImageSize="58 58"/>
+		<SourceTexture Name="ru_storm.dds" OffsetAndScale="0.587891 0.472656 0.113281 0.226563" OffsetAndScale_V2="0.587891 0.472656 0.113281 0.226563" AtlasSize="512 256" OriginalImageSize="58 58"/>
+		<SourceTexture Name="ru_sun.dds" OffsetAndScale="0.587891 0.707031 0.113281 0.226563" OffsetAndScale_V2="0.587891 0.707031 0.113281 0.226563" AtlasSize="512 256" OriginalImageSize="58 58"/>
+		<SourceTexture Name="ru_wind.dds" OffsetAndScale="0.705078 0.003906 0.113281 0.226563" OffsetAndScale_V2="0.705078 0.003906 0.113281 0.226563" AtlasSize="512 256" OriginalImageSize="58 58"/>
+	</AtlasTexture>
+</AtlasData>

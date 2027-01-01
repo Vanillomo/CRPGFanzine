@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- This is an example of a State file -->
+<!--Edited by auto-script: This is no longer considered a source-exported-file and is only temporary.-->
+<!--Auto-script date: 10/12/2005 6:03:56 PM-->
+<MaterialState Name="FontState">
+  <DeviceState State="DS_ZENABLE" Value="FALSE" />
+  <DeviceState State="DS_ALPHABLENDENABLE" Value="TRUE" />
+  <DeviceState State="DS_SRCBLEND" Value="BLEND_SRCALPHA" />
+  <DeviceState State="DS_DESTBLEND" Value="BLEND_INVSRCALPHA" />
+  <DeviceState State="DS_ALPHATESTENABLE" Value="TRUE" />
+  <DeviceState State="DS_ALPHAREF" Value="8" />
+  <DeviceState State="DS_ALPHAFUNC" Value="CMP_GREATEREQUAL" />
+  <DeviceState State="DS_FILLMODE" Value="FILL_SOLID" />
+  <DeviceState State="DS_CULLMODE" Value="CULL_NONE" />
+  <DeviceState State="DS_STENCILENABLE" Value="FALSE" />
+  
+  <SamplerState SamplerName="diffuseSampler" State="SAMP_MINFILTER" Value="TEXFILT_POINT" />
+  <SamplerState SamplerName="diffuseSampler" State="SAMP_MAGFILTER" Value="TEXFILT_POINT" />
+  <SamplerState SamplerName="diffuseSampler" State="SAMP_MIPFILTER" Value="TEXFILT_NONE" />
+</MaterialState>

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<AtlasData>
+	<AtlasTexture Name="atl_CharGen_dxt5_00.dds">
+		<SourceTexture Name="CharGen_I1E7.dds" OffsetAndScale="0.000488 0.000488 0.448730 0.030762" OffsetAndScale_V2="0.000488 0.000488 0.448730 0.030762" AtlasSize="2048 2048" OriginalImageSize="919 63"/>
+		<SourceTexture Name="CharGen_I1DF.dds" OffsetAndScale="0.000488 0.032227 0.323242 0.290039" OffsetAndScale_V2="0.000488 0.032227 0.323242 0.290039" AtlasSize="2048 2048" OriginalImageSize="662 594"/>
+		<SourceTexture Name="CharGen_I272.dds" OffsetAndScale="0.000488 0.323242 0.301758 0.136230" OffsetAndScale_V2="0.000488 0.323242 0.301758 0.136230" AtlasSize="2048 2048" OriginalImageSize="618 279"/>
+		<SourceTexture Name="CharGen_I28E.dds" OffsetAndScale="0.000488 0.460449 0.247559 0.025879" OffsetAndScale_V2="0.000488 0.460449 0.247559 0.025879" AtlasSize="2048 2048" OriginalImageSize="507 53"/>
+		<SourceTexture Name="CharGen_I204.dds" OffsetAndScale="0.324707 0.032227 0.233887 0.141113" OffsetAndScale_V2="0.324707 0.032227 0.233887 0.141113" AtlasSize="2048 2048" OriginalImageSize="479 289"/>
+		<SourceTexture Name="CharGen_I2B2.dds" OffsetAndScale="0.450195 0.000488 0.233887 0.025879" OffsetAndScale_V2="0.450195 0.000488 0.233887 0.025879" AtlasSize="2048 2048" OriginalImageSize="479 53"/>
+		<SourceTexture Name="CharGen_I2B4.dds" OffsetAndScale="0.303223 0.323242 0.233887 0.025879" OffsetAndScale_V2="0.303223 0.323242 0.233887 0.025879" AtlasSize="2048 2048" OriginalImageSize="479 53"/>
+		<SourceTexture Name="CharGen_ID3.dds" OffsetAndScale="0.249023 0.460449 0.221191 0.018066" OffsetAndScale_V2="0.249023 0.460449 0.221191 0.018066" AtlasSize="2048 2048" OriginalImageSize="453 37"/>
+		<SourceTexture Name="CharGen_ID5.dds" OffsetAndScale="0.559570 0.032227 0.221191 0.018066" OffsetAndScale_V2="0.559570 0.032227 0.221191 0.018066" AtlasSize="2048 2048" OriginalImageSize="453 37"/>
+		<SourceTexture Name="CharGen_ID7.dds" OffsetAndScale="0.324707 0.174316 0.221191 0.018066" OffsetAndScale_V2="0.324707 0.174316 0.221191 0.018066" AtlasSize="2048 2048" OriginalImageSize="453 37"/>
+		<SourceTexture Name="paperdoll.dds" OffsetAndScale="0.000488 0.487305 0.219727 0.312500" OffsetAndScale_V2="0.000488 0.487305 0.219727 0.312500" AtlasSize="2048 2048" OriginalImageSize="450 640"/>
+		<SourceTexture Name="CharGen_I45.dds" OffsetAndScale="0.685059 0.000488 0.207520 0.013672" OffsetAndScale_V2="0.685059 0.000488 0.207520 0.013672" AtlasSize="2048 2048" OriginalImageSize="425 28"/>
+		<SourceTexture Name="CharGen_I94.dds" OffsetAndScale="0.303223 0.350098 0.197754 0.013672" OffsetAndScale_V2="0.303223 0.350098 0.197754 0.013672" AtlasSize="2048 2048" OriginalImageSize="405 28"/>
+		<SourceTexture Name="CharGen_I8D.dds" OffsetAndScale="0.538086 0.323242 0.197754 0.013672" OffsetAndScale_V2="0.538086 0.323242 0.197754 0.013672" AtlasSize="2048 2048" OriginalImageSize="405 28"/>
+		<SourceTexture Name="CharGen_I253.dds" OffsetAndScale="0.559570 0.051270 0.195313 0.094238" OffsetAndScale_V2="0.559570 0.051270 0.195313 0.094238" AtlasSize="2048 2048" OriginalImageSize="400 193"/>
+		<SourceTexture Name="CharGen_I2CC.dds" OffsetAndScale="0.324707 0.193359 0.186523 0.094238" OffsetAndScale_V2="0.324707 0.193359 0.186523 0.094238" AtlasSize="2048 2048" OriginalImageSize="382 193"/>
+		<SourceTexture Name="CharGen_I185.dds" OffsetAndScale="0.471191 0.460449 0.130859 0.020508" OffsetAndScale_V2="0.471191 0.460449 0.130859 0.020508" AtlasSize="2048 2048" OriginalImageSize="268 42"/>
+		<SourceTexture Name="CharGen_I18B.dds" OffsetAndScale="0.221191 0.487305 0.130859 0.020508" OffsetAndScale_V2="0.221191 0.487305 0.130859 0.020508" AtlasSize="2048 2048" OriginalImageSize="268 42"/>
+		<SourceTexture Name="CharGen_ID0.dds" OffsetAndScale="0.000488 0.800781 0.127930 0.031250" OffsetAndScale_V2="0.000488 0.800781 0.127930 0.031250" AtlasSize="2048 2048" OriginalImageSize="262 64"/>
+		<SourceTexture Name="CharGen_I190.dds" OffsetAndScale="0.781738 0.032227 0.124023 0.007324" OffsetAndScale_V2="0.781738 0.032227 0.124023 0.007324" AtlasSize="2048 2048" OriginalImageSize="254 15"/>
+		<SourceTexture Name="CharGen_IA8.dds" OffsetAndScale="0.303223 0.364746 0.115723 0.020020" OffsetAndScale_V2="0.303223 0.364746 0.115723 0.020020" AtlasSize="2048 2048" OriginalImageSize="237 41"/>
+		<SourceTexture Name="CharGen_IA5.dds" OffsetAndScale="0.736816 0.323242 0.115723 0.020020" OffsetAndScale_V2="0.736816 0.323242 0.115723 0.020020" AtlasSize="2048 2048" OriginalImageSize="237 41"/>
+		<SourceTexture Name="CharGen_IAA.dds" OffsetAndScale="0.559570 0.146484 0.115723 0.020020" OffsetAndScale_V2="0.559570 0.146484 0.115723 0.020020" AtlasSize="2048 2048" OriginalImageSize="237 41"/>
+		<SourceTexture Name="CharGen_I20C.dds" OffsetAndScale="0.755859 0.051270 0.114746 0.026367" OffsetAndScale_V2="0.755859 0.051270 0.114746 0.026367" AtlasSize="2048 2048" OriginalImageSize="235 54"/>
+		<SourceTexture Name="CharGen_I197.dds" OffsetAndScale="0.450195 0.027344 0.108398 0.000488" OffsetAndScale_V2="0.450195 0.027344 0.108398 0.000488" AtlasSize="2048 2048" OriginalImageSize="222 1"/>
+		<SourceTexture Name="CharGen_I2CF.dds" OffsetAndScale="0.221191 0.508789 0.089355 0.049805" OffsetAndScale_V2="0.221191 0.508789 0.089355 0.049805" AtlasSize="2048 2048" OriginalImageSize="183 102"/>
+		<SourceTexture Name="CharGen_I149.dds" OffsetAndScale="0.324707 0.288574 0.086426 0.026855" OffsetAndScale_V2="0.324707 0.288574 0.086426 0.026855" AtlasSize="2048 2048" OriginalImageSize="177 55"/>
+		<SourceTexture Name="CharGen_I9D.dds" OffsetAndScale="0.603027 0.460449 0.081543 0.018555" OffsetAndScale_V2="0.603027 0.460449 0.081543 0.018555" AtlasSize="2048 2048" OriginalImageSize="167 38"/>
+		<SourceTexture Name="CharGen_I17E.dds" OffsetAndScale="0.685059 0.015137 0.063477 0.013184" OffsetAndScale_V2="0.685059 0.015137 0.063477 0.013184" AtlasSize="2048 2048" OriginalImageSize="130 27"/>
+		<SourceTexture Name="CharGen_I278.dds" OffsetAndScale="0.000488 0.833008 0.046875 0.046875" OffsetAndScale_V2="0.000488 0.833008 0.046875 0.046875" AtlasSize="2048 2048" OriginalImageSize="96 96"/>
+		<SourceTexture Name="CharGen_I27D.dds" OffsetAndScale="0.419922 0.364746 0.046875 0.046875" OffsetAndScale_V2="0.419922 0.364746 0.046875 0.046875" AtlasSize="2048 2048" OriginalImageSize="96 96"/>
+		<SourceTexture Name="CharGen_I280.dds" OffsetAndScale="0.303223 0.385742 0.046875 0.046875" OffsetAndScale_V2="0.303223 0.385742 0.046875 0.046875" AtlasSize="2048 2048" OriginalImageSize="96 96"/>
+		<SourceTexture Name="CharGen_I258.dds" OffsetAndScale="0.512207 0.193359 0.035156 0.035156" OffsetAndScale_V2="0.512207 0.193359 0.035156 0.035156" AtlasSize="2048 2048" OriginalImageSize="72 72"/>
+		<SourceTexture Name="CharGen_I285.dds" OffsetAndScale="0.129395 0.800781 0.031250 0.031250" OffsetAndScale_V2="0.129395 0.800781 0.031250 0.031250" AtlasSize="2048 2048" OriginalImageSize="64 64"/>
+		<SourceTexture Name="CharGen_I1F5.dds" OffsetAndScale="0.559570 0.167480 0.029297 0.029297" OffsetAndScale_V2="0.559570 0.167480 0.029297 0.029297" AtlasSize="2048 2048" OriginalImageSize="60 60"/>
+		<SourceTexture Name="CharGen_IC8.dds" OffsetAndScale="0.755859 0.078613 0.029297 0.029297" OffsetAndScale_V2="0.755859 0.078613 0.029297 0.029297" AtlasSize="2048 2048" OriginalImageSize="60 60"/>
+		<SourceTexture Name="CharGen_IFD.dds" OffsetAndScale="0.353027 0.487305 0.020508 0.020508" OffsetAndScale_V2="0.353027 0.487305 0.020508 0.020508" AtlasSize="2048 2048" OriginalImageSize="42 42"/>
+		<SourceTexture Name="CharGen_I10B.dds" OffsetAndScale="0.853516 0.323242 0.019531 0.019531" OffsetAndScale_V2="0.853516 0.323242 0.019531 0.019531" AtlasSize="2048 2048" OriginalImageSize="40 40"/>
+		<SourceTexture Name="CharGen_I2C4.dds" OffsetAndScale="0.893555 0.000488 0.012695 0.012695" OffsetAndScale_V2="0.893555 0.000488 0.012695 0.012695" AtlasSize="2048 2048" OriginalImageSize="26 26"/>
+		<SourceTexture Name="CharGen_I2C5.dds" OffsetAndScale="0.546875 0.174316 0.011719 0.011719" OffsetAndScale_V2="0.546875 0.174316 0.011719 0.011719" AtlasSize="2048 2048" OriginalImageSize="24 24"/>
+		<SourceTexture Name="CharGen_I91.dds" OffsetAndScale="0.501953 0.350098 0.007324 0.011719" OffsetAndScale_V2="0.501953 0.350098 0.007324 0.011719" AtlasSize="2048 2048" OriginalImageSize="15 24"/>
+		<SourceTexture Name="CharGen_I97.dds" OffsetAndScale="0.676270 0.146484 0.007324 0.011719" OffsetAndScale_V2="0.676270 0.146484 0.007324 0.011719" AtlasSize="2048 2048" OriginalImageSize="15 24"/>
+		<SourceTexture Name="CharGen_I200.dds" OffsetAndScale="0.221191 0.559570 0.000488 0.229492" OffsetAndScale_V2="0.221191 0.559570 0.000488 0.229492" AtlasSize="2048 2048" OriginalImageSize="1 470"/>
+	</AtlasTexture>
+</AtlasData>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<AtlasData>
+	<AtlasTexture Name="atl_GUICommuni_dxt5_00.dds">
+		<SourceTexture Name="GUICommunityFeatures_I1A4.dds" OffsetAndScale="0.000977 0.003906 0.880859 0.003906" OffsetAndScale_V2="0.000977 0.003906 0.880859 0.003906" AtlasSize="1024 256" OriginalImageSize="902 1"/>
+		<SourceTexture Name="GUICommunityFeatures_I19D.dds" OffsetAndScale="0.000977 0.015625 0.495117 0.003906" OffsetAndScale_V2="0.000977 0.015625 0.495117 0.003906" AtlasSize="1024 256" OriginalImageSize="507 1"/>
+		<SourceTexture Name="GUICommunityFeatures_I18E.dds" OffsetAndScale="0.000977 0.027344 0.478516 0.175781" OffsetAndScale_V2="0.000977 0.027344 0.478516 0.175781" AtlasSize="1024 256" OriginalImageSize="490 45"/>
+		<SourceTexture Name="GUICommunityFeatures_I190.dds" OffsetAndScale="0.481445 0.027344 0.478516 0.175781" OffsetAndScale_V2="0.481445 0.027344 0.478516 0.175781" AtlasSize="1024 256" OriginalImageSize="490 45"/>
+		<SourceTexture Name="GUICommunityFeatures_I163.dds" OffsetAndScale="0.498047 0.015625 0.347656 0.003906" OffsetAndScale_V2="0.498047 0.015625 0.347656 0.003906" AtlasSize="1024 256" OriginalImageSize="356 1"/>
+		<SourceTexture Name="GUICommunityFeatures_IFB.dds" OffsetAndScale="0.000977 0.210938 0.314453 0.109375" OffsetAndScale_V2="0.000977 0.210938 0.314453 0.109375" AtlasSize="1024 256" OriginalImageSize="322 28"/>
+		<SourceTexture Name="GUICommunityFeatures_I108.dds" OffsetAndScale="0.000977 0.328125 0.313477 0.074219" OffsetAndScale_V2="0.000977 0.328125 0.313477 0.074219" AtlasSize="1024 256" OriginalImageSize="321 19"/>
+		<SourceTexture Name="GUICommunityFeatures_IE1.dds" OffsetAndScale="0.317383 0.210938 0.226563 0.062500" OffsetAndScale_V2="0.317383 0.210938 0.226563 0.062500" AtlasSize="1024 256" OriginalImageSize="232 16"/>
+		<SourceTexture Name="GUICommunityFeatures_IE.dds" OffsetAndScale="0.000977 0.410156 0.222656 0.046875" OffsetAndScale_V2="0.000977 0.410156 0.222656 0.046875" AtlasSize="1024 256" OriginalImageSize="228 12"/>
+		<SourceTexture Name="GUICommunityFeatures_I27.dds" OffsetAndScale="0.000977 0.464844 0.085938 0.343750" OffsetAndScale_V2="0.000977 0.464844 0.085938 0.343750" AtlasSize="1024 256" OriginalImageSize="88 88"/>
+		<SourceTexture Name="GUICommunityFeatures_I2A.dds" OffsetAndScale="0.088867 0.464844 0.082031 0.328125" OffsetAndScale_V2="0.088867 0.464844 0.082031 0.328125" AtlasSize="1024 256" OriginalImageSize="84 84"/>
+		<SourceTexture Name="GUICommunityFeatures_I98.dds" OffsetAndScale="0.172852 0.464844 0.052734 0.210938" OffsetAndScale_V2="0.172852 0.464844 0.052734 0.210938" AtlasSize="1024 256" OriginalImageSize="54 54"/>
+		<SourceTexture Name="GUICommunityFeatures_IC6.dds" OffsetAndScale="0.000977 0.816406 0.045898 0.179688" OffsetAndScale_V2="0.000977 0.816406 0.045898 0.179688" AtlasSize="1024 256" OriginalImageSize="47 46"/>
+		<SourceTexture Name="GUICommunityFeatures_I142.dds" OffsetAndScale="0.961914 0.027344 0.035156 0.164063" OffsetAndScale_V2="0.961914 0.027344 0.035156 0.164063" AtlasSize="1024 256" OriginalImageSize="36 42"/>
+		<SourceTexture Name="GUICommunityFeatures_I145.dds" OffsetAndScale="0.088867 0.800781 0.035156 0.164063" OffsetAndScale_V2="0.088867 0.800781 0.035156 0.164063" AtlasSize="1024 256" OriginalImageSize="36 42"/>
+		<SourceTexture Name="GUICommunityFeatures_I149.dds" OffsetAndScale="0.172852 0.683594 0.035156 0.164063" OffsetAndScale_V2="0.172852 0.683594 0.035156 0.164063" AtlasSize="1024 256" OriginalImageSize="36 42"/>
+		<SourceTexture Name="GUICommunityFeatures_I4C.dds" OffsetAndScale="0.317383 0.281250 0.028320 0.011719" OffsetAndScale_V2="0.317383 0.281250 0.028320 0.011719" AtlasSize="1024 256" OriginalImageSize="29 3"/>
+		<SourceTexture Name="GUICommunityFeatures_I2E.dds" OffsetAndScale="0.545898 0.210938 0.027344 0.109375" OffsetAndScale_V2="0.545898 0.210938 0.027344 0.109375" AtlasSize="1024 256" OriginalImageSize="28 28"/>
+		<SourceTexture Name="GUICommunityFeatures_ID2.dds" OffsetAndScale="0.227539 0.464844 0.025391 0.101563" OffsetAndScale_V2="0.227539 0.464844 0.025391 0.101563" AtlasSize="1024 256" OriginalImageSize="26 26"/>
+		<SourceTexture Name="GUICommunityFeatures_I1A0.dds" OffsetAndScale="0.048828 0.816406 0.023438 0.117188" OffsetAndScale_V2="0.048828 0.816406 0.023438 0.117188" AtlasSize="1024 256" OriginalImageSize="24 30"/>
+		<SourceTexture Name="GUICommunityFeatures_I20.dds" OffsetAndScale="0.125977 0.800781 0.019531 0.078125" OffsetAndScale_V2="0.125977 0.800781 0.019531 0.078125" AtlasSize="1024 256" OriginalImageSize="20 20"/>
+		<SourceTexture Name="GUICommunityFeatures_I19A.dds" OffsetAndScale="0.316406 0.328125 0.010742 0.039063" OffsetAndScale_V2="0.316406 0.328125 0.010742 0.039063" AtlasSize="1024 256" OriginalImageSize="11 10"/>
+	</AtlasTexture>
+</AtlasData>

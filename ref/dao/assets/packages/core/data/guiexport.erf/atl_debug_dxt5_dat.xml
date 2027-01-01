@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<AtlasData>
+	<AtlasTexture Name="atl_Debug_dxt5_00.dds">
+		<SourceTexture Name="Debug_I13.dds" OffsetAndScale="0.015625 0.015625 0.312500 0.312500" OffsetAndScale_V2="0.015625 0.015625 0.312500 0.312500" AtlasSize="64 64" OriginalImageSize="20 20"/>
+		<SourceTexture Name="Debug_IC.dds" OffsetAndScale="0.359375 0.015625 0.312500 0.312500" OffsetAndScale_V2="0.359375 0.015625 0.312500 0.312500" AtlasSize="64 64" OriginalImageSize="20 20"/>
+		<SourceTexture Name="Debug_IF.dds" OffsetAndScale="0.015625 0.359375 0.312500 0.312500" OffsetAndScale_V2="0.015625 0.359375 0.312500 0.312500" AtlasSize="64 64" OriginalImageSize="20 20"/>
+		<SourceTexture Name="Debug_I46.dds" OffsetAndScale="0.359375 0.359375 0.140625 0.140625" OffsetAndScale_V2="0.359375 0.359375 0.140625 0.140625" AtlasSize="64 64" OriginalImageSize="9 9"/>
+	</AtlasTexture>
+</AtlasData>

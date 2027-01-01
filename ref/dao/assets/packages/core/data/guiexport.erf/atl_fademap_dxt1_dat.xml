@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<AtlasData>
+	<AtlasTexture Name="atl_FadeMap_dxt1_00.dds">
+		<SourceTexture Name="dxt1_cloud3.dds" OffsetAndScale="0.000488 0.000488 0.537109 0.416016" OffsetAndScale_V2="0.000488 0.000488 0.537109 0.416016" AtlasSize="2048 2048" OriginalImageSize="1100 852"/>
+		<SourceTexture Name="dxt1_cloud4.dds" OffsetAndScale="0.000488 0.417480 0.537109 0.262695" OffsetAndScale_V2="0.000488 0.417480 0.537109 0.262695" AtlasSize="2048 2048" OriginalImageSize="1100 538"/>
+		<SourceTexture Name="dxt1_cloud6.dds" OffsetAndScale="0.000488 0.681152 0.488281 0.316895" OffsetAndScale_V2="0.000488 0.681152 0.488281 0.316895" AtlasSize="2048 2048" OriginalImageSize="1000 649"/>
+		<SourceTexture Name="dxt1_pool2.dds" OffsetAndScale="0.538574 0.000488 0.395996 0.395996" OffsetAndScale_V2="0.538574 0.000488 0.395996 0.395996" AtlasSize="2048 2048" OriginalImageSize="811 811"/>
+	</AtlasTexture>
+	<AtlasTexture Name="atl_FadeMap_dxt1_01.dds">
+		<SourceTexture Name="dxt1_ring.dds" OffsetAndScale="0.000488 0.000977 0.439453 0.878906" OffsetAndScale_V2="0.000488 0.000977 0.439453 0.878906" AtlasSize="2048 1024" OriginalImageSize="900 900"/>
+		<SourceTexture Name="dxt1_pool3.dds" OffsetAndScale="0.440918 0.000977 0.395996 0.791992" OffsetAndScale_V2="0.440918 0.000977 0.395996 0.791992" AtlasSize="2048 1024" OriginalImageSize="811 811"/>
+	</AtlasTexture>
+</AtlasData>

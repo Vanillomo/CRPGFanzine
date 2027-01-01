@@ -96,4 +96,4 @@
 #dos .bookScroll .track button:active{cursor:grabbing}
 #dos .bookScroll button:disabled{opacity:1;cursor:default}
 #dos .artTools button{font-family:'Microsoft YaHei',sans-serif}
-
+#dos p strong{font:inherit;font-weight:700;letter-spacing:normal;color:inherit}

@@ -1,0 +1,498 @@
+{
+  "book.png": [
+    "BookBack_I3.dds",
+    "atl_shared_dxt5_00.dds",
+    1,
+    90,
+    1024,
+    768
+  ],
+  "5.png": [
+    "dxt1_leatherBackTop.png.dds",
+    "atl_shared_dxt1_00.dds",
+    724,
+    63,
+    469,
+    170
+  ],
+  "6.png": [
+    "dxt1_leatherBackRight.png.dds",
+    "atl_shared_dxt1_01.dds",
+    439,
+    1,
+    55,
+    432
+  ],
+  "7.png": [
+    "dxt1_leatherBackLeft.png.dds",
+    "atl_shared_dxt1_00.dds",
+    1661,
+    1610,
+    64,
+    432
+  ],
+  "8.png": [
+    "dxt1_leatherBackBot.png.dds",
+    "atl_shared_dxt1_00.dds",
+    1168,
+    442,
+    468,
+    69
+  ],
+  "15.png": [
+    "dxt1_bgArt_journalR_75%.dds",
+    "atl_shared_dxt1_00.dds",
+    714,
+    1442,
+    311,
+    432
+  ],
+  "16.png": [
+    "dxt1_bgArt_journalL_75%.dds",
+    "atl_shared_dxt1_00.dds",
+    1516,
+    159,
+    269,
+    250
+  ],
+  "94.png": [
+    "journal_I5E.dds",
+    "atl_shared_dxt5_00.dds",
+    992,
+    1975,
+    369,
+    43
+  ],
+  "101.png": [
+    "journal_I65.dds",
+    "atl_shared_dxt5_00.dds",
+    1498,
+    732,
+    369,
+    43
+  ],
+  "105.png": [
+    "journal_I69.dds",
+    "atl_shared_dxt5_00.dds",
+    1,
+    1835,
+    369,
+    43
+  ],
+  "122.png": [
+    "journal_I7A.dds",
+    "atl_shared_dxt5_00.dds",
+    1498,
+    777,
+    367,
+    24
+  ],
+  "131.png": [
+    "journal_I83.dds",
+    "atl_shared_dxt5_00.dds",
+    1547,
+    425,
+    377,
+    39
+  ],
+  "151.png": [
+    "journal_I97.dds",
+    "atl_shared_dxt5_01.dds",
+    1818,
+    1826,
+    55,
+    58
+  ],
+  "154.png": [
+    "journal_I9A.dds",
+    "atl_shared_dxt5_01.dds",
+    332,
+    1485,
+    55,
+    58
+  ],
+  "157.png": [
+    "journal_I9D.dds",
+    "atl_shared_dxt5_01.dds",
+    1200,
+    1967,
+    56,
+    54
+  ],
+  "161.png": [
+    "journal_IA1.dds",
+    "atl_shared_dxt5_00.dds",
+    1828,
+    1822,
+    182,
+    40
+  ],
+  "165.png": [
+    "journal_IA5.dds",
+    "atl_shared_dxt5_00.dds",
+    1828,
+    1864,
+    182,
+    40
+  ],
+  "176.png": [
+    "levelUp_I44.dds",
+    "atl_shared_dxt5_01.dds",
+    389,
+    132,
+    363,
+    40
+  ],
+  "178.png": [
+    "levelUp_I46.dds",
+    "atl_shared_dxt5_01.dds",
+    389,
+    90,
+    363,
+    40
+  ],
+  "180.png": [
+    "levelUp_I48.dds",
+    "atl_shared_dxt5_01.dds",
+    389,
+    174,
+    363,
+    40
+  ],
+  "202.png": [
+    "journal_ICA.dds",
+    "atl_shared_dxt5_00.dds",
+    1,
+    1880,
+    367,
+    24
+  ],
+  "208.png": [
+    "inventory_I1C8.dds",
+    "atl_shared_dxt5_01.dds",
+    587,
+    1853,
+    50,
+    58
+  ],
+  "214.png": [
+    "abilities_I1A.dds",
+    "atl_shared_dxt5_00.dds",
+    2030,
+    1605,
+    17,
+    27
+  ],
+  "310.png": [
+    "journal_I136.dds",
+    "atl_shared_dxt5_01.dds",
+    1809,
+    1530,
+    53,
+    54
+  ],
+  "327.png": [
+    "journal_I147.dds",
+    "atl_shared_dxt5_00.dds",
+    1367,
+    1941,
+    83,
+    22
+  ],
+  "458.png": [
+    "journal_I1CA.dds",
+    "atl_shared_dxt5_01.dds",
+    1886,
+    1262,
+    53,
+    53
+  ],
+  "461.png": [
+    "journal_I1CD.dds",
+    "atl_shared_dxt5_01.dds",
+    1946,
+    1262,
+    53,
+    53
+  ],
+  "464.png": [
+    "journal_I1D0.dds",
+    "atl_shared_dxt5_01.dds",
+    801,
+    1722,
+    59,
+    57
+  ],
+  "468.png": [
+    "journal_I1D4.dds",
+    "atl_shared_dxt5_01.dds",
+    801,
+    1667,
+    61,
+    53
+  ],
+  "471.png": [
+    "journal_I1D7.dds",
+    "atl_shared_dxt5_01.dds",
+    1578,
+    1475,
+    61,
+    53
+  ],
+  "474.png": [
+    "journal_I1DA.dds",
+    "atl_shared_dxt5_01.dds",
+    1641,
+    1475,
+    58,
+    53
+  ],
+  "507.png": [
+    "levelUp_I122.dds",
+    "atl_shared_dxt5_01.dds",
+    389,
+    43,
+    363,
+    45
+  ],
+  "510.png": [
+    "levelUp_I125.dds",
+    "atl_shared_dxt5_01.dds",
+    389,
+    1,
+    363,
+    40
+  ],
+  "514.png": [
+    "levelUp_I12F.dds",
+    "atl_shared_dxt5_00.dds",
+    1462,
+    1990,
+    363,
+    45
+  ],
+  "528.png": [
+    "abilities_I7B.dds",
+    "atl_shared_dxt5_00.dds",
+    2020,
+    1738,
+    27,
+    27
+  ],
+  "531.png": [
+    "abilities_I7E.dds",
+    "atl_shared_dxt5_00.dds",
+    2020,
+    1780,
+    27,
+    27
+  ],
+  "552.png": [
+    "journal_I228.dds",
+    "atl_shared_dxt5_00.dds",
+    1547,
+    296,
+    469,
+    89
+  ],
+  "553.png": [
+    "journal_I229.dds",
+    "atl_shared_dxt5_00.dds",
+    1027,
+    571,
+    469,
+    171
+  ],
+  "554.png": [
+    "Crafting_I113.dds",
+    "atl_shared_dxt5_02.dds",
+    1,
+    1,
+    53,
+    411
+  ],
+  "555.png": [
+    "Crafting_I114.dds",
+    "atl_shared_dxt5_01.dds",
+    1508,
+    1475,
+    68,
+    411
+  ],
+  "567.png": [
+    "journal_I237.dds",
+    "atl_shared_dxt5_01.dds",
+    389,
+    312,
+    356,
+    35
+  ],
+  "570.png": [
+    "journal_I23A.dds",
+    "atl_shared_dxt5_00.dds",
+    1023,
+    860,
+    456,
+    26
+  ],
+  "573.png": [
+    "journal_I23D.dds",
+    "atl_shared_dxt5_00.dds",
+    999,
+    974,
+    446,
+    24
+  ],
+  "576.png": [
+    "journal_I240.dds",
+    "atl_shared_dxt5_00.dds",
+    1,
+    1660,
+    435,
+    36
+  ],
+  "67.jpg": [
+    "CRPGFanzineFinal.pdf",
+    34,
+    152
+  ],
+  "68.webp": [
+    "CRPGFanzineFinal.pdf",
+    35,
+    154
+  ],
+  "69.webp": [
+    "CRPGFanzineFinal.pdf",
+    35,
+    155
+  ],
+  "70.webp": [
+    "CRPGFanzineFinal.pdf",
+    36,
+    114
+  ],
+  "71.webp": [
+    "CRPGFanzineFinal.pdf",
+    36,
+    115
+  ],
+  "72.webp": [
+    "CRPGFanzineFinal.pdf",
+    37,
+    117
+  ],
+  "73.webp": [
+    "CRPGFanzineFinal.pdf",
+    37,
+    118
+  ],
+  "74.jpg": [
+    "CRPGFanzineFinal.pdf",
+    38,
+    120
+  ],
+  "75.jpg": [
+    "CRPGFanzineFinal.pdf",
+    38,
+    121
+  ],
+  "76.jpg": [
+    "CRPGFanzineFinal.pdf",
+    39,
+    123
+  ],
+  "77.jpg": [
+    "CRPGFanzineFinal.pdf",
+    39,
+    124
+  ],
+  "origin": "packages/core/data/guiexport.erf | journal.gfx + bookback.gfx | atl_shared | PC, build 21245176",
+  "454.png": [
+    "dxt_1printy.png.dds",
+    "atl_shared_dxt5_00.dds",
+    1498,
+    845,
+    351,
+    12
+  ],
+  "652.png": [
+    "journal_I28C.dds",
+    "atl_shared_dxt5_01.dds",
+    1508,
+    1888,
+    60,
+    61
+  ],
+  "655.png": [
+    "journal_I28F.dds",
+    "atl_shared_dxt5_01.dds",
+    1809,
+    1087,
+    64,
+    66
+  ],
+  "591.png": [
+    "inventory_I11A.dds",
+    "atl_shared_dxt5_01.dds",
+    239,
+    1027,
+    139,
+    47
+  ],
+  "594.png": [
+    "inventory_I117.dds",
+    "atl_shared_dxt5_00.dds",
+    1902,
+    1017,
+    139,
+    47
+  ],
+  "585.png": [
+    "journal_I249.dds",
+    "atl_shared_dxt5_00.dds",
+    1363,
+    1975,
+    65,
+    25
+  ],
+  "588.png": [
+    "journal_I24C.dds",
+    "atl_shared_dxt5_00.dds",
+    1394,
+    1787,
+    65,
+    25
+  ],
+  "633.png": [
+    "journal_I279.dds",
+    "atl_shared_dxt5_00.dds",
+    1424,
+    778,
+    62,
+    35
+  ],
+  "636.png": [
+    "journal_I27C.dds",
+    "atl_shared_dxt5_00.dds",
+    367,
+    1948,
+    62,
+    35
+  ],
+  "579.png": [
+    "journal_I243.dds",
+    "atl_shared_dxt5_00.dds",
+    1383,
+    1887,
+    67,
+    51
+  ],
+  "582.png": [
+    "journal_I246.dds",
+    "atl_shared_dxt5_01.dds",
+    1144,
+    730,
+    67,
+    51
+  ]
+}
